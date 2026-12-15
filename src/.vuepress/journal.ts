@@ -34,21 +34,33 @@ export const journal: Plugin = {
       .map(page => {
         const fm = page.frontmatter;
         const chars = page.content.replace(/\s+/g, "").length;
+        // 回顾月份用于编排，发布日期仍由 date 提供给文章、SEO 和 RSS。
+        const reviewMonth = String(fm.reviewMonth ?? "");
+        const published = day(fm.date);
+        const date = day(fm.added ?? fm.date);
+        if (reviewMonth && (!/^\d{4}-(0[1-9]|1[0-2])$/.test(reviewMonth) || reviewMonth > published.slice(0, 7))) {
+          throw new Error(page.path + " 的回顾月份无效");
+        }
+        const archiveKey = reviewMonth || date;
+        const monthLabel = reviewMonth
+          ? Number(reviewMonth.slice(5)) + " 月" + (fm.reviewSpan || "") + "回顾"
+          : "";
         return {
           path: page.path, title: page.title, description: String(fm.description),
           column: fm.column, art: fm.art, tags: fm.tag || [], categories: fm.category || [],
-          date: day(fm.added ?? fm.date), published: day(fm.date), written: day(fm.written ?? fm.date),
+          date, published, written: day(fm.written ?? fm.date), archiveKey, reviewMonth, monthLabel,
           revised: day(fm.revised), revisionNote: fm.revisionNote,
           minutes: Math.max(1, Math.ceil(chars / 420)),
         };
-      }).sort((a, b) => b.date.localeCompare(a.date) || b.written.localeCompare(a.written) || a.path.localeCompare(b.path, "zh-CN"));
+      }).sort((a, b) => b.archiveKey.localeCompare(a.archiveKey) || b.written.localeCompare(a.written) || a.path.localeCompare(b.path, "zh-CN"));
     await app.writeTemp("journal.js", "export default " + JSON.stringify(posts));
 
     if (app.env.isBuild) {
-      const items = posts.map(post => {
+      const items = [...posts].sort((a, b) => b.published.localeCompare(a.published)).map(post => {
         const link = new URL(app.options.base + post.path.slice(1), origin).href;
         const date = new Date(post.published + "T09:00:00+08:00").toUTCString();
-        return "<item><title>" + escapeXml(post.title) + "</title><link>" + link +
+        const label = post.reviewMonth ? post.reviewMonth.slice(0, 4) + " 年 " + post.monthLabel + " · " : "";
+        return "<item><title>" + escapeXml(label + post.title) + "</title><link>" + link +
           "</link><guid>" + link + "</guid><pubDate>" + date + "</pubDate><description>" +
           escapeXml(post.description) + "</description></item>";
       });

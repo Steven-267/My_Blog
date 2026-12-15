@@ -11,9 +11,9 @@ const page = usePageData()
 const path = computed(() => decodeURIComponent(page.value.path))
 const post = computed(() => posts.find(p => p.path === page.value.path))
 const nav = [['首页','/'], ['专栏','/category/'], ['归档','/timeline/'], ['关于','/about.html']]
-const columns = ['后端开发','AI 应用','开源实践','算法笔记','随笔']
-const covers = ['java','agent','redis','algorithm','essay']
-const years = [...new Set(posts.map(p => p.date.slice(0,4)))]
+const columns = ['后端开发','前端开发','AI 应用','开源实践','算法笔记','随笔']
+const covers = ['java','stream','agent','redis','algorithm','essay']
+const years = [...new Set(posts.map(p => p.archiveKey.slice(0,4)))]
 const tags = [...new Set(posts.flatMap(p => p.tags))]
 const slug = tag => tag.toLowerCase().replaceAll(' ', '-')
 const listing = computed(() => {
@@ -79,17 +79,20 @@ function toggle() {
         </div>
         <section class="group" v-for="column in columns" :id="column" :key="column">
           <h2>{{ column }}</h2>
-          <a v-for="p in posts.filter(p => p.column === column)" :href="withBase(p.path)" class="row-link" :key="p.path"><b>{{ p.title }}</b><time>{{ p.date }}</time><Icon name="arrow" :size="17"/></a>
+          <a v-for="p in posts.filter(p => p.column === column)" :href="withBase(p.path)" class="row-link" :key="p.path"><b>{{ p.title }}</b><span v-if="p.reviewMonth" class="month-label">{{ p.monthLabel }}</span><time v-else>{{ p.date }}</time><Icon name="arrow" :size="17"/></a>
         </section>
       </main>
       <main v-else-if="path === '/timeline/'" class="page">
         <div class="eyebrow">ARCHIVE</div><h1>文章归档</h1>
-        <p class="sub">{{ posts.length }} 篇手记，按首次收录时间排列。旧文的本站发布日期见正文。</p>
-        <div class="years"><a v-for="year in years" :href="'#y' + year" :key="year">{{ year }}</a></div>
+        <p class="sub">共 {{ posts.length }} 篇。月度手记按回顾月份归档，其他文章按收录时间排列。</p>
+        <div class="years">
+          <a v-for="year in years" :href="'#y' + year" :key="year">{{ year }}</a>
+          <a :href="withBase('/tag/月度手记/')">月度手记</a>
+        </div>
         <section v-for="year in years" class="group" :key="year" :id="'y' + year">
-          <h2>{{ year }} <small>{{ posts.filter(p => p.date.startsWith(year)).length }} 篇</small></h2>
-          <a v-for="p in posts.filter(p => p.date.startsWith(year))" :key="p.path" :href="withBase(p.path)" class="row-link">
-            <time>{{ p.date.slice(5) }}</time><b>{{ p.title }}</b><small>{{ p.column }}</small>
+          <h2>{{ year }} <small>{{ posts.filter(p => p.archiveKey.startsWith(year)).length }} 篇</small></h2>
+          <a v-for="p in posts.filter(p => p.archiveKey.startsWith(year))" :key="p.path" :href="withBase(p.path)" class="row-link">
+            <span v-if="p.reviewMonth" class="month-label">{{ p.monthLabel }}</span><time v-else>{{ p.date.slice(5) }}</time><b>{{ p.title }}</b><small>{{ p.column }}</small>
           </a>
         </section>
       </main>
@@ -103,7 +106,7 @@ function toggle() {
       </main>
       <main v-else class="page">
         <div class="eyebrow">INDEX</div><h1>{{ listing[0] }}</h1>
-        <a v-for="p in listing[1]" :key="p.path" :href="withBase(p.path)" class="row-link"><time>{{ p.date }}</time><b>{{ p.title }}</b></a>
+        <a v-for="p in listing[1]" :key="p.path" :href="withBase(p.path)" class="row-link"><span v-if="p.reviewMonth" class="month-label">{{ p.monthLabel }}</span><time v-else>{{ p.date }}</time><b>{{ p.title }}</b></a>
       </main>
     </div>
     <footer class="wrap foot"><span>© Steven · Think Different. Code Better.</span><a :href="withBase('/tag/')">标签</a><a href="https://github.com/Steven-267/My_Blog">GitHub</a><a :href="withBase('/rss.xml')">RSS</a></footer>

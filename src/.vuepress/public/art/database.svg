@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img" aria-label="三层数据库、带游标的分页记录与放大镜">
+  <defs>
+    <pattern id="grain" patternUnits="userSpaceOnUse" width="81" height="73">
+      <path stroke="#184b43" opacity=".16" stroke-width="1.2" d="M11 14h1m13-7h1M1 60h2m63 7h1M56 33h1M23 56h1m24 4h1M72 15h2M32 36h1M7 30h1"/>
+      <path stroke="#fffae9" opacity=".58" stroke-width="1.4" d="M14 67h2M22 22h2m30-13h1M67 29h2M74 54h1m-27-7h2M37 11h1m-27 31h1m15 6h1"/>
+    </pattern>
+    <pattern id="dots" patternUnits="userSpaceOnUse" width="7" height="7" patternTransform="rotate(28)">
+      <circle cx="2" cy="2" r="1.1" fill="#184b43"/>
+    </pattern>
+    <pattern id="cross" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(38)">
+      <path stroke="#184b43" stroke-width="1.4" d="M1 0v7"/>
+    </pattern>
+    <path id="spark" d="M0-16C2-5 4-2 13 0 4 2 2 5 0 16-2 5-4 2-13 0-4-2-2-5 0-16Z"/>
+  </defs>
+  <rect width="720" height="360" fill="#c6dfce"/>
+  <ellipse cx="360" cy="194" rx="189" ry="110" fill="url(#dots)" opacity=".32"/>
+  <circle cx="360" cy="177" r="137" fill="#fffae9" opacity=".52"/>
+  <ellipse cx="368" cy="302" rx="157" ry="11" fill="#184b43" opacity=".22"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#184b43" stroke-width="4.5">
+    <path d="M171 214c-130-91 346-196 396-65S163 304 154 238" stroke-width="2.5" stroke-dasharray="2 10" opacity=".68"/>
+    <path d="M189 93v15m-8-7h16m352 130v15m-8-7h16" stroke="#e36440"/>
+
+    <g transform="translate(-8 3)">
+      <path fill="#184b43" d="M252 100h220v156a110 38 0 0 1-220 0Z"/>
+      <g transform="translate(0 244)">
+        <path fill="#6fb19c" d="M244 -29V5a109 33 0 0 0 218 0V-29Z"/>
+        <path fill="#fffae9" d="M244 -35V-2a109 33 0 0 0 218 0V-35Z"/>
+        <path fill="url(#dots)" stroke="none" d="M362 -7h99v8q-10 21-99 28Z"/>
+        <path d="M302 2v12m12 -10v12m12 -11v12" stroke-width="4"/>
+        <circle cx="273" cy="0" r="5.5" stroke="none" fill="#e36440"/>
+        <ellipse cx="353" cy="-36" rx="109" ry="33" fill="#90c9ac"/>
+      </g>
+      <g transform="translate(0 183)">
+        <path fill="#6fb19c" d="M244 -29V5a109 33 0 0 0 218 0V-29Z"/>
+        <path fill="#fffae9" d="M244 -35V-2a109 33 0 0 0 218 0V-35Z"/>
+        <path fill="url(#dots)" stroke="none" d="M362 -7h99v8q-10 21-99 28Z"/>
+        <path d="M302 2v12m12 -10v12m12 -11v12" stroke-width="4"/>
+        <circle cx="273" cy="0" r="5.5" stroke="none" fill="#e36440"/>
+        <ellipse cx="353" cy="-36" rx="109" ry="33" fill="#90c9ac"/>
+      </g>
+      <g transform="translate(0 122)">
+        <path fill="#6fb19c" d="M244 -29V5a109 33 0 0 0 218 0V-29Z"/>
+        <path fill="#fffae9" d="M244 -35V-2a109 33 0 0 0 218 0V-35Z"/>
+        <path fill="url(#dots)" stroke="none" d="M362 -7h99v8q-10 21-99 28Z"/>
+        <path d="M302 2v12m12 -10v12m12 -11v12" stroke-width="4"/>
+        <circle cx="273" cy="0" r="5.5" stroke="none" fill="#e36440"/>
+        <ellipse cx="353" cy="-36" rx="109" ry="33" fill="#90c9ac"/>
+      </g>
+      <ellipse cx="353" cy="86" rx="89" ry="23" fill="#184b43" stroke="none"/>
+      <ellipse cx="353" cy="89" rx="85" ry="19" fill="#5d9682" stroke="none"/>
+      <path d="M289 86q30-13 80-10" stroke="#c9efcf" stroke-width="3.5"/>
+      <path d="M333 90h41m-12-9 17 9-17 8" stroke="#fffae9"/>
+    </g>
+    <g transform="translate(168 136) rotate(-10)">
+      <rect x="5" y="6" width="112" height="83" rx="12" fill="#184b43"/>
+      <rect width="112" height="83" rx="12" fill="#fffae9"/>
+      <path d="M18 20h7m13 0h55M18 63h7m13 0h39" stroke-width="5"/>
+      <rect x="10" y="32" width="92" height="19" rx="6" stroke="none" fill="#e36440"/>
+      <path d="M18 42h7m13 0h49" stroke="#fffae9"/>
+    </g>
+    <g transform="translate(432 192) rotate(7)">
+      <path d="M35 40l29 29" stroke-width="23"/>
+      <path d="M50 52l52 52" stroke-width="33"/><path d="M50 52l52 52" stroke="#e36440" stroke-width="23"/>
+      <path d="M58 52l43 42" stroke="#ffa377" stroke-width="4"/>
+      <circle cx="3" cy="5" r="66" fill="#184b43"/>
+      <circle r="66" fill="#e36440"/>
+      <circle r="54" fill="#e2f5e7"/>
+      <path d="M-38-13Q-32-32-11-38" stroke="#fff" stroke-width="8"/>
+      <path d="M-16-28v53l14-13 10 19 12-7L9 5l20-3Z" fill="#184b43" stroke-width="2"/>
+    </g>
+  </g>
+  <g fill="#fffae9"><use href="#spark" x="237" y="58"/><use href="#spark" x="565" y="155"/><use href="#spark" x="185" y="275"/></g>
+  <g fill="#184b43"><use href="#spark" x="140" y="185"/><use href="#spark" transform="translate(517 53) scale(.8)"/><circle cx="555" cy="121" r="3"/><circle cx="226" cy="245" r="4"/></g>
+  <g fill="#e36440"><circle cx="153" cy="119" r="5"/><circle cx="584" cy="201" r="4"/><circle cx="498" cy="281" r="4"/></g>
+  <rect width="720" height="360" fill="url(#grain)"/>
+</svg>

@@ -5,9 +5,14 @@ import posts from '@temp/journal.js'
 import Icon from './Icon.vue'
 const props = defineProps({ post: Object })
 const page = usePageData()
+const series = posts.filter(p => p.reviewMonth)
+const neighbors = computed(() => {
+  const index = series.findIndex(p => p.path === props.post.path)
+  return index < 0 ? [] : [series[index + 1], series[index - 1]].filter(Boolean)
+})
 const related = computed(() => {
   const affinity = p => p.tags.filter(t => props.post.tags.includes(t)).length + (p.column === props.post.column ? 1 : 0)
-  return posts.filter(p => p.path !== props.post.path).sort((a,b) => affinity(b) - affinity(a)).slice(0,3)
+  return posts.filter(p => p.path !== props.post.path && !neighbors.value.includes(p)).sort((a,b) => affinity(b) - affinity(a)).slice(0,3)
 })
 const headers = computed(() => page.value.headers.filter(h => !h.title.startsWith('题目')))
 </script>
@@ -15,6 +20,7 @@ const headers = computed(() => page.value.headers.filter(h => !h.title.startsWit
   <main class="reader">
     <div class="copy">
       <a class="trail" :href="withBase('/category/#' + post.column)">{{ post.column }}</a>
+      <a v-if="post.reviewMonth" class="review-trail" :href="withBase('/tag/月度手记/')">{{ post.reviewMonth.slice(0, 4) }} 年 {{ post.monthLabel }}</a>
       <h1>{{ post.title }}</h1>
       <div class="byline">
         <a href="https://github.com/Steven-267">Steven</a>
@@ -28,6 +34,12 @@ const headers = computed(() => page.value.headers.filter(h => !h.title.startsWit
       <div class="post-tags">
         <a v-for="tag in post.tags" :key="tag" :href="withBase('/tag/' + tag.toLowerCase().replaceAll(' ', '-') + '/')"># {{ tag }}</a>
       </div>
+      <section v-if="neighbors.length" class="next monthly-nav">
+        <h2><a :href="withBase('/tag/月度手记/')">月度手记</a></h2>
+        <a v-for="p in neighbors" :key="p.path" class="row-link" :href="withBase(p.path)">
+          <span class="month-label">{{ p.monthLabel }}</span><b>{{ p.title }}</b><Icon name="arrow" :size="17"/>
+        </a>
+      </section>
       <section class="next">
         <h2>继续阅读</h2>
         <a v-for="p in related" :key="p.path" class="row-link" :href="withBase(p.path)"><b>{{ p.title }}</b><Icon name="arrow" :size="17"/></a>

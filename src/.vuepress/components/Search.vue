@@ -10,7 +10,7 @@ const term = ref('')
 const matches = computed(() => {
   const terms = term.value.trim().toLowerCase().split(/\s+/)
   return posts.filter(p => {
-    const haystack = [p.title, p.column, ...p.tags, p.description].join(' ').toLowerCase()
+    const haystack = [p.title, p.column, ...p.tags, p.description, p.reviewMonth, p.monthLabel.replaceAll(' ', '')].join(' ').toLowerCase()
     return terms.every(word => haystack.includes(word))
   })
 })

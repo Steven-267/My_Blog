@@ -5,12 +5,12 @@ import posts from '@temp/journal.js'
 import Icon from './Icon.vue'
 
 defineProps({ columns: Array })
-const compact = { '后端开发': '后端', 'AI 应用': 'AI', '开源实践': '开源', '算法笔记': '算法' }
+const compact = { '后端开发': '后端', '前端开发': '前端', 'AI 应用': 'AI', '开源实践': '开源', '算法笔记': '算法' }
 const current = ref('全部')
 const revisions = posts.filter(p => p.revisionNote).sort((a,b) => b.revised.localeCompare(a.revised)).slice(0, 3)
-const limit = ref(8)
+const limit = ref(10)
 const filtered = computed(() => posts.filter(p => current.value === '全部' || p.column === current.value))
-watch(current, () => { limit.value = 8 })
+watch(current, () => { limit.value = 10 })
 </script>
 <template>
   <section class="feed" id="articles">
@@ -25,14 +25,14 @@ watch(current, () => { limit.value = 8 })
     <div class="cards">
       <a class="post-card" v-for="post in filtered.slice(0, 3)" :key="post.path" :href="withBase(post.path)">
         <div class="cover"><img :src="withBase('/art/' + post.art + '.svg')" alt="" width="720" height="360"/></div>
-        <div class="meta"><strong>{{ post.column }}</strong><i></i><time>{{ post.published }}</time><i></i>{{ post.minutes }} 分钟</div>
+        <div class="meta"><strong>{{ post.column }}</strong><i></i><span v-if="post.reviewMonth" class="month-label">{{ post.monthLabel }}</span><time v-else>{{ post.published }}</time><i></i>{{ post.minutes }} 分钟</div>
         <h3>{{ post.title }}</h3>
         <p>{{ post.description }}</p>
       </a>
     </div>
     <div class="briefs">
       <a class="row-link" v-for="p in filtered.slice(3,limit)" :href="withBase(p.path)" :key="p.path">
-        <time>{{ p.published }}</time><b>{{ p.title }}</b><small>{{ p.column }}</small><Icon name="arrow" :size="17"/>
+        <span v-if="p.reviewMonth" class="month-label">{{ p.monthLabel }}</span><time v-else>{{ p.published }}</time><b>{{ p.title }}</b><small>{{ p.column }}</small><Icon name="arrow" :size="17"/>
       </a>
     </div>
     <button v-if="filtered.length > limit" class="more" @click="limit += 9">更多文章 <Icon name="down" :size="16"/></button>
