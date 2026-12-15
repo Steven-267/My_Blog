@@ -1,5 +1,6 @@
 ---
 date: 2026-12-15
+series: 编程实验
 reviewMonth: "2026-11"
 column: 前端开发
 art: stream
@@ -8,7 +9,7 @@ description: 用两个只差 1 的 ID 重现 Map 覆盖，解释 JavaScript 的�
 category:
   - 技术教程
 tag:
-  - 月度手记
+  - 编程实验
   - JavaScript
   - JSON
   - 接口设计

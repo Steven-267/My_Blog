@@ -1,5 +1,6 @@
 ---
 date: 2026-12-15
+series: 编程实验
 reviewMonth: "2026-09"
 column: 后端开发
 art: java
@@ -8,7 +9,7 @@ description: 以奥克兰的九月为例，验证半开区间、跨时区日期�
 category:
   - 后端
 tag:
-  - 月度手记
+  - 编程实验
   - Java
   - 时区
   - 数据统计

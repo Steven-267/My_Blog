@@ -1,4 +1,4 @@
-import { copyFileSync } from "node:fs";
+import { copyFileSync, mkdirSync, writeFileSync } from "node:fs";
 import { editions } from "../../scripts/editions.mjs";
 import { createPage, type Plugin } from "vuepress/core";
 
@@ -47,12 +47,13 @@ export const journal: Plugin = {
           : "";
         return {
           path: page.path, title: page.title, description: String(fm.description),
-          column: fm.column, art: fm.art, tags: fm.tag || [], categories: fm.category || [],
+          column: fm.column, art: fm.art, series: fm.series, cover: fm.cover, highlight: fm.highlight,
+          experiment: fm.experiment, tags: fm.tag || [], categories: fm.category || [],
           date, published, written: day(fm.written ?? fm.date), archiveKey, reviewMonth, monthLabel,
           revised: day(fm.revised), revisionNote: fm.revisionNote,
           minutes: Math.max(1, Math.ceil(chars / 420)),
         };
-      }).sort((a, b) => b.archiveKey.localeCompare(a.archiveKey) || b.written.localeCompare(a.written) || a.path.localeCompare(b.path, "zh-CN"));
+      }).sort((a, b) => b.archiveKey.localeCompare(a.archiveKey) || Number(Boolean(b.cover)) - Number(Boolean(a.cover)) || b.written.localeCompare(a.written) || a.path.localeCompare(b.path, "zh-CN"));
     await app.writeTemp("journal.js", "export default " + JSON.stringify(posts));
 
     if (app.env.isBuild) {
@@ -73,5 +74,16 @@ export const journal: Plugin = {
   },
   onGenerated(app) {
     copyFileSync(app.dir.temp("rss.xml"), app.dir.dest("rss.xml"));
+    // 从正文生成下载文件，读者拿到的脚本和展示的代码始终一致。
+    for (const page of app.pages) {
+      const name = page.frontmatter.experiment;
+      if (!name) continue;
+      const parts = [...page.content.matchAll(/^```python\n([\s\S]*?)^```[ \t]*$/gm)];
+      if (!/^[a-z0-9-]+\.py$/.test(String(name)) || !parts.length) {
+        throw new Error(page.path + " 缺少可下载的实验代码或文件名无效");
+      }
+      mkdirSync(app.dir.dest("experiments"), { recursive: true });
+      writeFileSync(app.dir.dest("experiments/" + name), parts.map(m => m[1]).join("\n"));
+    }
   },
 };

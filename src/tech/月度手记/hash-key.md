@@ -1,5 +1,6 @@
 ---
 date: 2026-12-15
+series: 编程实验
 reviewMonth: "2026-06"
 column: 后端开发
 art: algorithm
@@ -8,7 +9,7 @@ description: 把列表里的 1 改成 17，两个键落在同一个桶里，get 
 category:
   - 后端
 tag:
-  - 月度手记
+  - 编程实验
   - Java
   - HashMap
   - 集合

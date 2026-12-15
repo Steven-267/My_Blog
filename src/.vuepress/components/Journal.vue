@@ -10,7 +10,7 @@ import Reader from './Reader.vue'
 const page = usePageData()
 const path = computed(() => decodeURIComponent(page.value.path))
 const post = computed(() => posts.find(p => p.path === page.value.path))
-const nav = [['首页','/'], ['专栏','/category/'], ['归档','/timeline/'], ['关于','/about.html']]
+const nav = [['首页','/'], ['AI 月刊','/tag/月度手记/'], ['专栏','/category/'], ['归档','/timeline/'], ['关于','/about.html']]
 const columns = ['后端开发','前端开发','AI 应用','开源实践','算法笔记','随笔']
 const covers = ['java','stream','agent','redis','algorithm','essay']
 const years = [...new Set(posts.map(p => p.archiveKey.slice(0,4)))]
@@ -54,7 +54,7 @@ function toggle() {
           <div class="welcome">
             <div class="eyebrow">THINK DIFFERENT. CODE BETTER.</div>
             <h1>你好，我是 <em>Steven</em><span>.</span></h1>
-            <p>写后端，做开源，也聊聊技术之外的事。</p>
+            <p>写后端，做开源，动手验证 AI 工程里的问题。</p>
             <div class="actions">
               <a class="primary" href="#articles">浏览文章 <Icon name="down" :size="17" /></a>
               <a :href="withBase('/rss.xml')"><Icon name="rss" :size="17"/> 订阅 RSS</a>
@@ -84,10 +84,11 @@ function toggle() {
       </main>
       <main v-else-if="path === '/timeline/'" class="page">
         <div class="eyebrow">ARCHIVE</div><h1>文章归档</h1>
-        <p class="sub">共 {{ posts.length }} 篇。月度手记按回顾月份归档，其他文章按收录时间排列。</p>
+        <p class="sub">共 {{ posts.length }} 篇。AI 月刊和编程实验按回顾月份归档，其他文章按收录时间排列。</p>
         <div class="years">
           <a v-for="year in years" :href="'#y' + year" :key="year">{{ year }}</a>
-          <a :href="withBase('/tag/月度手记/')">月度手记</a>
+          <a :href="withBase('/tag/月度手记/')">AI 月度手记</a>
+          <a :href="withBase('/tag/编程实验/')">编程实验</a>
         </div>
         <section v-for="year in years" class="group" :key="year" :id="'y' + year">
           <h2>{{ year }} <small>{{ posts.filter(p => p.archiveKey.startsWith(year)).length }} 篇</small></h2>
@@ -95,6 +96,22 @@ function toggle() {
             <span v-if="p.reviewMonth" class="month-label">{{ p.monthLabel }}</span><time v-else>{{ p.date.slice(5) }}</time><b>{{ p.title }}</b><small>{{ p.column }}</small>
           </a>
         </section>
+      </main>
+      <main v-else-if="path === '/tag/月度手记/' || path === '/tech/AI月刊/'" class="page special">
+        <div class="eyebrow">AI ENGINEERING · 2026</div>
+        <h1>AI 工程月度手记</h1>
+        <p class="sub">每月从一则模型发布读起，用代码检验一个工程判断。文中附原始资料、实验数据和复现方法。</p>
+        <div class="editions">
+          <a v-for="(p, i) in posts.filter(p => p.series === '月度手记')" :href="withBase(p.path)" :key="p.path" class="edition">
+            <img :src="withBase(p.cover)" width="588" height="294" :loading="i < 2 ? 'eager' : 'lazy'" alt=""/>
+            <div>
+              <div class="edition-meta">{{ p.monthLabel }}<span> / </span>{{ p.minutes }} 分钟</div>
+              <h2>{{ p.title }}</h2>
+              <p>{{ p.highlight }}</p>
+            </div>
+          </a>
+        </div>
+        <a class="other-series" :href="withBase('/tag/编程实验/')">继续读 Java、前端与数据库编程实验 →</a>
       </main>
       <main v-else-if="path === '/tag/'" class="page">
         <div class="eyebrow">TOPICS</div><h1>标签</h1>

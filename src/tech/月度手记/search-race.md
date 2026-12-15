@@ -1,5 +1,6 @@
 ---
 date: 2026-12-15
+series: 编程实验
 reviewMonth: "2026-08"
 column: 前端开发
 art: stream
@@ -8,7 +9,7 @@ description: 用两个可以手动放行的 Promise 复现搜索结果倒退。�
 category:
   - 技术教程
 tag:
-  - 月度手记
+  - 编程实验
   - JavaScript
   - Promise
   - 前端

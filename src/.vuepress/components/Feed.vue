@@ -9,7 +9,19 @@ const compact = { '后端开发': '后端', '前端开发': '前端', 'AI 应用
 const current = ref('全部')
 const revisions = posts.filter(p => p.revisionNote).sort((a,b) => b.revised.localeCompare(a.revised)).slice(0, 3)
 const limit = ref(10)
-const filtered = computed(() => posts.filter(p => current.value === '全部' || p.column === current.value))
+const filtered = computed(() => {
+  if (current.value !== '全部') return posts.filter(p => p.column === current.value)
+  // 同一年回顾的主文连排，配套的编程实验放在该组之后。
+  const entries = []
+  for (const year of new Set(posts.map(p => p.archiveKey.slice(0, 4)))) {
+    const group = posts.filter(p => p.archiveKey.startsWith(year))
+    const labs = group.filter(p => p.series === '编程实验')
+    const primary = group.filter(p => p.series !== '编程实验')
+    const end = primary.findLastIndex(p => p.series === '月度手记') + 1
+    entries.push(...primary.slice(0, end), ...labs, ...primary.slice(end))
+  }
+  return entries
+})
 watch(current, () => { limit.value = 10 })
 </script>
 <template>
@@ -24,7 +36,7 @@ watch(current, () => { limit.value = 10 })
     </div>
     <div class="cards">
       <a class="post-card" v-for="post in filtered.slice(0, 3)" :key="post.path" :href="withBase(post.path)">
-        <div class="cover"><img :src="withBase('/art/' + post.art + '.svg')" alt="" width="720" height="360"/></div>
+        <div class="cover"><img :src="withBase(post.cover || '/art/' + post.art + '.svg')" alt="" width="720" height="360"/></div>
         <div class="meta"><strong>{{ post.column }}</strong><i></i><span v-if="post.reviewMonth" class="month-label">{{ post.monthLabel }}</span><time v-else>{{ post.published }}</time><i></i>{{ post.minutes }} 分钟</div>
         <h3>{{ post.title }}</h3>
         <p>{{ post.description }}</p>

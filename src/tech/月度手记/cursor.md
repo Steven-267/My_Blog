@@ -1,5 +1,6 @@
 ---
 date: 2026-12-15
+series: 编程实验
 reviewMonth: "2026-12"
 reviewSpan: 上半月
 column: 后端开发
@@ -9,7 +10,7 @@ description: 六篇文章分三页展示。只用时间戳会漏掉同一秒发�
 category:
   - 后端
 tag:
-  - 月度手记
+  - 编程实验
   - SQL
   - SQLite
   - 分页

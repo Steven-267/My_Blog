@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="496" viewBox="0 0 760 496" role="img" aria-labelledby="t d" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif"><title id="t">重合的候选很多，丢掉的权重却不小</title><desc id="d">12 层，每层选 32 个位置 · 其中特定位置的权重设为 31。每四层选一次，省去 9 次选取，集中权重的覆盖率却降至 62.5%。</desc>
+<rect x="0.00" y="0.00" width="760.00" height="496.00" rx="16" fill="#f7f5ec"/>
+<rect x="0.00" y="0.00" width="10.00" height="496.00" rx="4" fill="#14685c"/>
+<text x="35.0" y="49.0" fill="#123a36" font-size="28" font-weight="700" text-anchor="start">重合的候选很多，丢掉的权重却不小</text>
+<text x="35.0" y="82.0" fill="#526a65" font-size="20" font-weight="520" text-anchor="start">12 层，每层选 32 个位置 · 其中特定位置的权重设为 31</text>
+<text x="728.0" y="48.0" fill="#d54c25" font-size="16" font-weight="700" text-anchor="end">FIG. 06</text>
+<path d="M35 440L727 440" stroke="#cbd9d1" stroke-width="2"/>
+<text x="35.0" y="475.0" fill="#526a65" font-size="19" font-weight="520" text-anchor="start">每四层选一次，省去 9 次选取，集中权重的覆盖率却降至 62.5%。</text>
+<rect x="181.00" y="109.00" width="15.00" height="15.00" rx="3" fill="#14685c"/>
+<text x="204.0" y="123.0" fill="#526a65" font-size="19" font-weight="520" text-anchor="start">候选重合率</text>
+<rect x="416.00" y="109.00" width="15.00" height="15.00" rx="3" fill="#d54c25"/>
+<text x="439.0" y="123.0" fill="#526a65" font-size="19" font-weight="520" text-anchor="start">集中权重覆盖率</text>
+<text x="34.0" y="173.0" fill="#123a36" font-size="21" font-weight="620" text-anchor="start">逐层重选</text>
+<text x="34.0" y="204.0" fill="#526a65" font-size="18" font-weight="520" text-anchor="start">选取 12 次</text>
+<rect x="181.00" y="153.00" width="405.00" height="22.00" rx="3" fill="#d9ebe2"/>
+<rect x="181.00" y="153.00" width="405.00" height="22.00" rx="3" fill="#14685c"/>
+<text x="710.0" y="172.0" fill="#14685c" font-size="21" font-weight="670" text-anchor="end">100%</text>
+<rect x="181.00" y="185.00" width="405.00" height="22.00" rx="3" fill="#d9ebe2"/>
+<rect x="181.00" y="185.00" width="405.00" height="22.00" rx="3" fill="#d54c25"/>
+<text x="710.0" y="204.0" fill="#d54c25" font-size="21" font-weight="670" text-anchor="end">100%</text>
+<text x="34.0" y="267.0" fill="#123a36" font-size="21" font-weight="620" text-anchor="start">两层共享</text>
+<text x="34.0" y="298.0" fill="#526a65" font-size="18" font-weight="520" text-anchor="start">选取 6 次</text>
+<rect x="181.00" y="247.00" width="405.00" height="22.00" rx="3" fill="#d9ebe2"/>
+<rect x="181.00" y="247.00" width="398.68" height="22.00" rx="3" fill="#14685c"/>
+<text x="710.0" y="266.0" fill="#14685c" font-size="21" font-weight="670" text-anchor="end">98.44%</text>
+<rect x="181.00" y="279.00" width="405.00" height="22.00" rx="3" fill="#d9ebe2"/>
+<rect x="181.00" y="279.00" width="303.75" height="22.00" rx="3" fill="#d54c25"/>
+<text x="710.0" y="298.0" fill="#d54c25" font-size="21" font-weight="670" text-anchor="end">75%</text>
+<text x="34.0" y="361.0" fill="#123a36" font-size="21" font-weight="620" text-anchor="start">四层共享</text>
+<text x="34.0" y="392.0" fill="#526a65" font-size="18" font-weight="520" text-anchor="start">选取 3 次</text>
+<rect x="181.00" y="341.00" width="405.00" height="22.00" rx="3" fill="#d9ebe2"/>
+<rect x="181.00" y="341.00" width="395.52" height="22.00" rx="3" fill="#14685c"/>
+<text x="710.0" y="360.0" fill="#14685c" font-size="21" font-weight="670" text-anchor="end">97.66%</text>
+<rect x="181.00" y="373.00" width="405.00" height="22.00" rx="3" fill="#d9ebe2"/>
+<rect x="181.00" y="373.00" width="253.12" height="22.00" rx="3" fill="#d54c25"/>
+<text x="710.0" y="392.0" fill="#d54c25" font-size="21" font-weight="670" text-anchor="end">62.5%</text>
+</svg>

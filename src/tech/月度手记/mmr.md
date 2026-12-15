@@ -1,5 +1,6 @@
 ---
 date: 2026-12-15
+series: 编程实验
 reviewMonth: "2026-10"
 column: AI 应用
 art: agent
@@ -8,7 +9,7 @@ description: 同一句上传警告占了三个位置，真正能帮用户处理�
 category:
   - 技术教程
 tag:
-  - 月度手记
+  - 编程实验
   - RAG
   - 检索重排
   - MMR

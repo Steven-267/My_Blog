@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="464" viewBox="0 0 760 464" role="img" aria-labelledby="t d" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif"><title id="t">更短的输入，也可能有更多内容要重算</title><desc id="d">12 轮工具请求 · 每行长度为累计输入单元数。同一份模拟历史，仅比较相邻前缀。实际缓存命中由服务端决定。</desc>
+<rect x="0.00" y="0.00" width="760.00" height="464.00" rx="16" fill="#f7f5ec"/>
+<rect x="0.00" y="0.00" width="10.00" height="464.00" rx="4" fill="#14685c"/>
+<text x="35.0" y="49.0" fill="#123a36" font-size="28" font-weight="700" text-anchor="start">更短的输入，也可能有更多内容要重算</text>
+<text x="35.0" y="82.0" fill="#526a65" font-size="20" font-weight="520" text-anchor="start">12 轮工具请求 · 每行长度为累计输入单元数</text>
+<text x="728.0" y="48.0" fill="#d54c25" font-size="16" font-weight="700" text-anchor="end">FIG. 05</text>
+<path d="M35 408L727 408" stroke="#cbd9d1" stroke-width="2"/>
+<text x="35.0" y="443.0" fill="#526a65" font-size="19" font-weight="520" text-anchor="start">同一份模拟历史，仅比较相邻前缀。实际缓存命中由服务端决定。</text>
+<rect x="180.00" y="111.00" width="15.00" height="15.00" rx="3" fill="#14685c"/>
+<text x="203.0" y="125.0" fill="#526a65" font-size="19" font-weight="520" text-anchor="start">相同前缀</text>
+<rect x="365.00" y="111.00" width="15.00" height="15.00" rx="3" fill="#d54c25"/>
+<text x="388.0" y="125.0" fill="#526a65" font-size="19" font-weight="520" text-anchor="start">前缀之外</text>
+<text x="720.0" y="125.0" fill="#526a65" font-size="19" font-weight="550" text-anchor="end">非前缀单元</text>
+<text x="34.0" y="175.0" fill="#123a36" font-size="20" font-weight="610" text-anchor="start">时间在前</text>
+<rect x="180.00" y="150.00" width="422.00" height="34.00" rx="2" fill="#d54c25"/>
+<text x="717.0" y="175.0" fill="#d54c25" font-size="23" font-weight="680" text-anchor="end">64,524</text>
+<text x="34.0" y="238.0" fill="#123a36" font-size="20" font-weight="610" text-anchor="start">只在尾部追加</text>
+<rect x="180.00" y="213.00" width="368.34" height="34.00" rx="2" fill="#14685c"/>
+<rect x="548.34" y="213.00" width="53.66" height="34.00" rx="2" fill="#d54c25"/>
+<text x="717.0" y="238.0" fill="#d54c25" font-size="23" font-weight="680" text-anchor="end">8,204</text>
+<text x="34.0" y="301.0" fill="#123a36" font-size="20" font-weight="610" text-anchor="start">逐轮摘要</text>
+<rect x="180.00" y="276.00" width="150.69" height="34.00" rx="2" fill="#14685c"/>
+<rect x="330.69" y="276.00" width="95.51" height="34.00" rx="2" fill="#d54c25"/>
+<text x="717.0" y="301.0" fill="#d54c25" font-size="23" font-weight="680" text-anchor="end">14,604</text>
+<text x="34.0" y="364.0" fill="#123a36" font-size="20" font-weight="610" text-anchor="start">三轮一摘要</text>
+<rect x="180.00" y="339.00" width="192.54" height="34.00" rx="2" fill="#14685c"/>
+<rect x="372.54" y="339.00" width="56.17" height="34.00" rx="2" fill="#d54c25"/>
+<text x="717.0" y="364.0" fill="#d54c25" font-size="23" font-weight="680" text-anchor="end">8,588</text>
+</svg>

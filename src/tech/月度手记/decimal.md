@@ -1,5 +1,6 @@
 ---
 date: 2026-12-15
+series: 编程实验
 reviewMonth: "2026-05"
 column: 后端开发
 art: java
@@ -8,7 +9,7 @@ description: 用 Java 拆开三种金额问题，看看 0.1 的输入误差、10
 category:
   - 后端
 tag:
-  - 月度手记
+  - 编程实验
   - Java
   - BigDecimal
   - 舍入

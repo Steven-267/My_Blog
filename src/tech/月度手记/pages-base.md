@@ -1,5 +1,6 @@
 ---
 date: 2026-12-15
+series: 编程实验
 reviewMonth: "2026-07"
 column: 前端开发
 art: route
@@ -8,7 +9,7 @@ description: 拿本站的图标做实验，用 new URL 算出浏览器真正请�
 category:
   - 技术教程
 tag:
-  - 月度手记
+  - 编程实验
   - GitHub Pages
   - VuePress
   - 前端

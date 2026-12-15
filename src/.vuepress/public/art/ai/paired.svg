@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="516" viewBox="0 0 760 516" role="img" aria-labelledby="t d" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif"><title id="t">同样多通过 4 题，回退规模完全不同</title><desc id="d">每组 100 题 · 按行区分旧版结果，按列区分新版结果。右上角是旧版通过、新版失败的题。只看总分看不出这 16 处退步。</desc>
+<rect x="0.00" y="0.00" width="760.00" height="516.00" rx="16" fill="#f7f5ec"/>
+<rect x="0.00" y="0.00" width="10.00" height="516.00" rx="4" fill="#14685c"/>
+<text x="35.0" y="49.0" fill="#123a36" font-size="28" font-weight="700" text-anchor="start">同样多通过 4 题，回退规模完全不同</text>
+<text x="35.0" y="82.0" fill="#526a65" font-size="20" font-weight="520" text-anchor="start">每组 100 题 · 按行区分旧版结果，按列区分新版结果</text>
+<text x="728.0" y="48.0" fill="#d54c25" font-size="16" font-weight="700" text-anchor="end">FIG. 12A</text>
+<path d="M35 460L727 460" stroke="#cbd9d1" stroke-width="2"/>
+<text x="35.0" y="495.0" fill="#526a65" font-size="19" font-weight="520" text-anchor="start">右上角是旧版通过、新版失败的题。只看总分看不出这 16 处退步。</text>
+<text x="36.0" y="138.0" fill="#123a36" font-size="23" font-weight="680" text-anchor="start">甲组 · 4 处分歧</text>
+<text x="174.0" y="183.0" fill="#526a65" font-size="18" font-weight="520" text-anchor="middle">新通过</text>
+<text x="36.0" y="258.0" fill="#526a65" font-size="18" font-weight="520" text-anchor="start">旧通过</text>
+<text x="300.0" y="183.0" fill="#526a65" font-size="18" font-weight="520" text-anchor="middle">新失败</text>
+<text x="36.0" y="376.0" fill="#526a65" font-size="18" font-weight="520" text-anchor="start">旧失败</text>
+<rect x="113.00" y="202.00" width="120.00" height="111.00" rx="8" fill="#d9ebe2"/>
+<text x="173.0" y="268.0" fill="#123a36" font-size="34" font-weight="710" text-anchor="middle">80</text>
+<rect x="239.00" y="202.00" width="120.00" height="111.00" rx="8" fill="#f5e9db"/>
+<text x="299.0" y="268.0" fill="#123a36" font-size="34" font-weight="710" text-anchor="middle">0</text>
+<rect x="113.00" y="320.00" width="120.00" height="111.00" rx="8" fill="#85c9b3"/>
+<text x="173.0" y="386.0" fill="#123a36" font-size="34" font-weight="710" text-anchor="middle">4</text>
+<rect x="239.00" y="320.00" width="120.00" height="111.00" rx="8" fill="#e7e8df"/>
+<text x="299.0" y="386.0" fill="#123a36" font-size="34" font-weight="710" text-anchor="middle">16</text>
+<text x="391.0" y="138.0" fill="#123a36" font-size="23" font-weight="680" text-anchor="start">乙组 · 36 处分歧</text>
+<text x="529.0" y="183.0" fill="#526a65" font-size="18" font-weight="520" text-anchor="middle">新通过</text>
+<text x="391.0" y="258.0" fill="#526a65" font-size="18" font-weight="520" text-anchor="start">旧通过</text>
+<text x="655.0" y="183.0" fill="#526a65" font-size="18" font-weight="520" text-anchor="middle">新失败</text>
+<text x="391.0" y="376.0" fill="#526a65" font-size="18" font-weight="520" text-anchor="start">旧失败</text>
+<rect x="468.00" y="202.00" width="120.00" height="111.00" rx="8" fill="#d9ebe2"/>
+<text x="528.0" y="268.0" fill="#123a36" font-size="34" font-weight="710" text-anchor="middle">64</text>
+<rect x="594.00" y="202.00" width="120.00" height="111.00" rx="8" fill="#fac09c"/>
+<text x="654.0" y="268.0" fill="#123a36" font-size="34" font-weight="710" text-anchor="middle">16</text>
+<rect x="468.00" y="320.00" width="120.00" height="111.00" rx="8" fill="#85c9b3"/>
+<text x="528.0" y="386.0" fill="#123a36" font-size="34" font-weight="710" text-anchor="middle">20</text>
+<rect x="594.00" y="320.00" width="120.00" height="111.00" rx="8" fill="#e7e8df"/>
+<text x="654.0" y="386.0" fill="#123a36" font-size="34" font-weight="710" text-anchor="middle">0</text>
+</svg>
