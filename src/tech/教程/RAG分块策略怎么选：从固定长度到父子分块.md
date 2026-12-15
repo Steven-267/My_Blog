@@ -1,6 +1,11 @@
 ---
-title: RAG分块策略怎么选：从固定长度到父子分块
-date: 2025-08-15
+title: RAG 的文档怎么切？从固定长度到父子分块
+date: 2026-04-07
+added: 2026-04-07
+written: 2025-08-15
+column: AI 应用
+art: documents
+description: 从一段接口文档出发，比较小片段的命中率和完整上下文的价值。
 category:
   - 技术教程
 tag:

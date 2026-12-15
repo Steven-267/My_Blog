@@ -1,6 +1,11 @@
 ---
-title: 流式输出模式怎么选：SSE、WebSocket、gRPC 和 Chunked 一次讲清楚
-date: 2025-09-15
+title: 流式输出怎么选？从 SSE 到 WebSocket 和 gRPC
+date: 2026-04-22
+added: 2026-04-22
+written: 2025-09-15
+column: 后端开发
+art: stream
+description: 从聊天回复、日志推送和双向通信出发，分清传输协议、消息边界和缓冲。
 category:
   - 技术教程
 tag:

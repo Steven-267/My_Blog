@@ -1,48 +1,49 @@
-
 name: 部署文档
-
 on:
   push:
-    branches:
-      - main
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    # 每周二北京时间 09:17 检查待发布文章
+    - cron: '17 1 * * 2'
 
 permissions:
   contents: write
 
+concurrency:
+  group: publish-blog
+  cancel-in-progress: false
+
 jobs:
   deploy-gh-pages:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 12
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-          # 如果你文档需要 Git 子模块，取消注释下一行
-          # submodules: true
-
-
-
-      - name: 设置 Node.js
+      - name: 安装 Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
           cache: npm
-
-      - name: 安装依赖
-        run: |
-          corepack enable
-          npm ci
-
-      - name: 构建文档
+      - name: 检查本周排期
+        if: github.event_name == 'schedule'
+        id: editions
+        run: node scripts/editions.mjs >> "$GITHUB_OUTPUT"
+      - name: 构建站点和订阅源
+        if: github.event_name != 'schedule' || steps.editions.outputs.due == 'true'
         env:
           NODE_OPTIONS: --max_old_space_size=8192
-        run: |-
+        run: |
+          npm ci --no-fund --no-audit
           npm run docs:build
-          > src/.vuepress/dist/.nojekyll
-
-      - name: 部署文档
+          node scripts/check-site.mjs
+          touch src/.vuepress/dist/.nojekyll
+      - name: 发布到 GitHub Pages
+        if: github.event_name != 'schedule' || steps.editions.outputs.due == 'true'
         uses: JamesIves/github-pages-deploy-action@v4
         with:
-          # 部署文档
           branch: gh-pages
           folder: src/.vuepress/dist

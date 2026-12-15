@@ -1,6 +1,11 @@
 ---
-icon: pen-to-square
-date: 2024-12-24
+title: 从一次远程调用开始设计 RPC 框架
+date: 2025-07-24
+added: 2025-07-09
+written: 2025-07-08
+column: 后端开发
+art: stream
+description: 从代理到网络传输，沿着一次调用拆解客户端和服务端的分工。
 category:
 - 后端
 tag:
@@ -188,4 +193,3 @@ public class RoundRobinLoadBalancer {
 8. 客户端反序列化成 User 对象返回
 
 ---
-

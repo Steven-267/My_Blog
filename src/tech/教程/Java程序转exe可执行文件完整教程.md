@@ -1,7 +1,12 @@
 ---
-title: MacOS实现 java程序转换成exe(程序附带rsa非对称加密鉴权修改密码github仓库)
-date: 2024-10-09
-sticky: 99
+title: 把 Java 程序打包成带 JRE 的 Windows 安装包
+date: 2025-07-24
+added: 2025-07-23
+written: 2024-10-09
+column: 后端开发
+art: java
+description: 从 macOS 上写好的 JAR 出发，记录在 Windows 上完成打包和安装验证的步骤。
+revised: 2026-12-15
 category:
   - 技术教程
 tag:
@@ -14,23 +19,15 @@ author: Steven267
 isOriginal: true
 ---
 
-# Java程序实现exe转化
+# 把 Java 程序打包成带 JRE 的 Windows 安装包
 
-## 前言
+我在 macOS 上写了一个 Java 桌面工具，希望使用者拿到安装包后就能直接运行。最后我用 exe4j 为 JAR 做启动器，再去 Windows 上用 Inno Setup 把启动器和 JRE 装到一起。
 
-公司给了一个需求，要求写一个工具，来实现rsa非对称加密鉴权，来实现不通过网络传输加密过程，来鉴权修改密码，用户通过在本地使用我的工具搭配私钥和新密码，可以实现生成签名，加密完成以后，需要封装成程序，方便以后用户部署本地使用。
+## 给 JAR 配置启动器
 
-RSA鉴权加密修改密码，仓库已上传github：<https://github.com/Steven-267/rsa>
+先从 [exe4j 官网](https://www.ej-technologies.com/exe4j) 获取软件，按所用版本的许可说明完成设置。
 
-## Java实现exe
-
-我也是第一次接触java转exe的东西，更何况我用的是mac，这就更加增加我的难度了，这个在后面也有印证，现在大部分都是使用exe4j来实现jar包转成exe程序，但是这个exe程序有个缺点，就是你的程序运行的主机必须有jre，没有jre程序还是跑不了，那么我们必须集成jre和我们的初始exe，这时候就需要使用inno setup这个软件了，但是这个软件支持windows版本，所以我在mac上使用docker desktop拉取了一个镜像，准备在docker中跑这个inno setup，结果iss的脚本文件一直报错，无奈只好抢同事的windows电脑，来实现集成的步骤。
-
-## jar包转exe程序
-
-要实现jar包转exe，我们需要使用exe4j，可以直接谷歌下载，然后记得填一下注册码就可以，这里注册码随便上网找一个，我这里随便找了一个参考：L-g782dn2d-1f1yqxx1rv1sqd。
-
-### 步骤1：启动exe4j并输入注册码
+### 步骤1：启动 exe4j
 
 ![exe4j启动界面](/My_Blog/assets/images/tutorials/java-exe/step1.png)
 
@@ -142,4 +139,4 @@ RSA鉴权加密修改密码，仓库已上传github：<https://github.com/Steven
 - **版本控制**：可以绑定特定JRE版本，避免兼容性问题
 - **专业外观**：可以自定义图标、启动画面等，提升软件专业度
 
-通过这种方式，我们成功解决了Java程序分发和部署的问题，让Java应用能够像原生Windows程序一样方便地安装和使用。 
+通过这种方式，我们成功解决了Java程序分发和部署的问题，让Java应用能够像原生Windows程序一样方便地安装和使用。

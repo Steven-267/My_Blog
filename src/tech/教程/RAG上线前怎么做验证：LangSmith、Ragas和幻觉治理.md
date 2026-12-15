@@ -1,6 +1,11 @@
 ---
-title: RAG上线前怎么做验证：LangSmith、Ragas 和幻觉治理
-date: 2025-08-21
+title: RAG 上线前，如何验证检索和回答质量？
+date: 2026-04-07
+added: 2026-04-07
+written: 2025-08-21
+column: AI 应用
+art: documents
+description: 分别检查检索是否命中、回答是否有依据，再定位需要调整的环节。
 category:
   - 技术教程
 tag:

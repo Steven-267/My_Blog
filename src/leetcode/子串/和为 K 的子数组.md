@@ -1,13 +1,19 @@
 ---
-icon: pen-to-square
-date: 2023-09-24
+title: 和为 K 的子数组，把区间和转成两个前缀和的差
+date: 2025-07-24
+added: 2024-11-22
+written: 2024-11-19
+column: 算法笔记
+art: algorithm
+description: 数组里允许负数时，试试在哈希表里记录前缀和。
 category:
-- 后端
+- 算法
 tag:
 - 子串
 - 前缀和
-- leecode
+- LeetCode
 ---
+
 # 和为 K 的子数组
 
 ---

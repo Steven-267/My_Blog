@@ -1,26 +1,19 @@
 import { defineUserConfig } from "vuepress";
-
 import theme from "./theme.js";
+import { journal, pagePatterns } from "./journal.js";
 
 export default defineUserConfig({
   base: "/My_Blog/",
-
   lang: "zh-CN",
-  title: "Steven267的技术博客",
-  description: "记录技术学习和面试准备的博客",
-
-  // 添加头部标签，预加载关键资源
+  title: "Steven’s Notes",
+  description: "Steven 的技术手记，记录后端、开源和 AI 应用里的具体问题。",
   head: [
-    // 预加载原始PNG背景图片，确保最佳画质体验
-    ['link', { rel: 'preload', href: '/My_Blog/assets/images/backgrounds/sunrise-mountain.png', as: 'image' }],
-    // 添加DNS预解析，加速资源加载
-    ['link', { rel: 'dns-prefetch', href: '//fonts.googleapis.com' }],
-    // 添加meta标签优化渲染性能
-    ['meta', { name: 'format-detection', content: 'telephone=no' }],
+    ["link", { rel: "icon", href: "/My_Blog/art/mark.svg", type: "image/svg+xml" }],
+    ["link", { rel: "alternate", href: "/My_Blog/rss.xml", type: "application/rss+xml", title: "Steven’s Notes" }],
+    ["meta", { name: "format-detection", content: "telephone=no" }],
   ],
-
+  pagePatterns,
+  shouldPrefetch: false,
   theme,
-
-  // 和 PWA 一起启用
-  // shouldPrefetch: false,
+  plugins: [journal],
 });

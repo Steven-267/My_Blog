@@ -1,6 +1,11 @@
 ---
-title: Java环境变量配置详解 - PATH与CLASSPATH
-date: 2023-10-29
+title: Java 环境变量里的 PATH 和 CLASSPATH
+date: 2025-07-24
+added: 2025-07-23
+written: 2023-10-29
+column: 后端开发
+art: java
+description: 从命令找不到和类找不到两种报错，分清两个搜索路径。
 category:
   - 技术教程
 tag:
@@ -178,4 +183,4 @@ export CLASSPATH=.:~/myproject/lib/*:~/myproject/classes
 - ❌ **避免手动CLASSPATH**：减少维护负担和错误风险
 - ✅ **标准化项目结构**：提高团队协作效率
 
-正确理解和配置Java环境变量是每个Java开发者的基础技能，掌握现代构建工具的使用更是提高开发效率的关键！ 
+正确理解和配置Java环境变量是每个Java开发者的基础技能，掌握现代构建工具的使用更是提高开发效率的关键！

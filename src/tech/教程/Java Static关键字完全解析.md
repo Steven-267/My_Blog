@@ -1,6 +1,11 @@
 ---
-title: Java Static关键字完全解析
-date: 2023-10-29
+title: Java 的 static 究竟属于谁？
+date: 2025-07-24
+added: 2025-07-23
+written: 2023-10-29
+column: 后端开发
+art: java
+description: 用类变量、静态方法和初始化顺序理解对象共享的状态。
 category:
   - 技术教程
 tag:
@@ -151,4 +156,4 @@ public class MathOperations {
 1. **明确用途**：只在确实需要类级别共享时使用
 2. **避免滥用**：不要为了方便而随意添加static
 3. **考虑线程安全**：静态变量在多线程环境下需要考虑同步
-4. **遵循设计原则**：保持良好的面向对象设计 
+4. **遵循设计原则**：保持良好的面向对象设计

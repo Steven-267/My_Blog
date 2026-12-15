@@ -1,6 +1,11 @@
 ---
-icon: pen-to-square
-date: 2024-09-16
+title: 消息队列从生产到消费，消息经过哪些环节？
+date: 2025-07-24
+added: 2025-07-12
+written: 2025-07-11
+column: 后端开发
+art: stream
+description: 从生产者、存储和消费者出发，梳理消息投递与确认。
 category:
 - 后端
 tag:

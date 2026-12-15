@@ -1,6 +1,11 @@
 ---
-title: 最简单的 CNN 入门：写给 Java 程序员和 AI 应用开发工程师
-date: 2025-07-30
+title: 卷积神经网络怎样从图片里识别特征？
+date: 2026-04-07
+added: 2026-04-07
+written: 2025-07-30
+column: AI 应用
+art: agent
+description: 从一张图、一个卷积核和几个数字开始读懂 CNN。
 category:
   - 技术教程
 tag:

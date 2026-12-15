@@ -1,0 +1,65 @@
+import { copyFileSync } from "node:fs";
+import { editions } from "../../scripts/editions.mjs";
+import { createPage, type Plugin } from "vuepress/core";
+
+const origin = "https://steven-267.github.io";
+const now = process.env.BLOG_AS_OF ? new Date(process.env.BLOG_AS_OF) : new Date();
+
+// 从构建入口排除尚未发布的稿件，防止搜索、标签、站点地图提前收录。
+export const pagePatterns = [
+  "**/*.md", "!.vuepress", "!node_modules",
+  ...editions(now).filter(item => !item.ready).map(item => "!" + item.source),
+];
+
+function day(value: unknown) {
+  return value instanceof Date ? value.toISOString().slice(0, 10) : String(value ?? "").slice(0, 10);
+}
+
+function escapeXml(text: string) {
+  return text.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;");
+}
+
+export const journal: Plugin = {
+  name: "steven-notes",
+  async onInitialized(app) {
+    // 旧文章曾把 LeetCode 拼成 leecode，继续保留历史标签页。
+    if (!app.pages.some(p => p.path === "/tag/leecode/")) {
+      app.pages.push(await createPage(app, {
+        path: "/tag/leecode/", frontmatter: { title: "LeetCode", article: false },
+      }));
+    }
+  },
+  async onPrepared(app) {
+    const posts = app.pages.filter(page => page.filePathRelative && page.frontmatter.column)
+      .map(page => {
+        const fm = page.frontmatter;
+        const chars = page.content.replace(/\s+/g, "").length;
+        return {
+          path: page.path, title: page.title, description: String(fm.description),
+          column: fm.column, art: fm.art, tags: fm.tag || [], categories: fm.category || [],
+          date: day(fm.added ?? fm.date), published: day(fm.date), written: day(fm.written ?? fm.date),
+          revised: day(fm.revised), revisionNote: fm.revisionNote,
+          minutes: Math.max(1, Math.ceil(chars / 420)),
+        };
+      }).sort((a, b) => b.date.localeCompare(a.date) || b.written.localeCompare(a.written) || a.path.localeCompare(b.path, "zh-CN"));
+    await app.writeTemp("journal.js", "export default " + JSON.stringify(posts));
+
+    if (app.env.isBuild) {
+      const items = posts.map(post => {
+        const link = new URL(app.options.base + post.path.slice(1), origin).href;
+        const date = new Date(post.published + "T09:00:00+08:00").toUTCString();
+        return "<item><title>" + escapeXml(post.title) + "</title><link>" + link +
+          "</link><guid>" + link + "</guid><pubDate>" + date + "</pubDate><description>" +
+          escapeXml(post.description) + "</description></item>";
+      });
+      const feed = '<?xml version="1.0" encoding="utf-8"?>\n<rss version="2.0"><channel>' +
+        '<title>Steven’s Notes</title><link>' + origin + app.options.base +
+        '</link><description>Steven 的技术手记</description><language>zh-CN</language>\n' +
+        items.join("\n") + "\n</channel></rss>";
+      await app.writeTemp("rss.xml", feed);
+    }
+  },
+  onGenerated(app) {
+    copyFileSync(app.dir.temp("rss.xml"), app.dir.dest("rss.xml"));
+  },
+};

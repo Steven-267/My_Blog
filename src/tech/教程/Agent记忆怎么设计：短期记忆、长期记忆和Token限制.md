@@ -1,6 +1,11 @@
 ---
-title: Agent记忆怎么设计：短期记忆、长期记忆和 Token 限制
-date: 2025-09-06
+title: Agent 的记忆怎么设计？从对话窗口到长期存储
+date: 2026-04-07
+added: 2026-04-07
+written: 2025-09-06
+column: AI 应用
+art: agent
+description: 同一段聊天，哪些内容该留在上下文里，哪些可以在下一次对话时找回来？
 category:
   - 技术教程
 tag:

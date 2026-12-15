@@ -1,6 +1,11 @@
 ---
-title: Prompt怎么写得更稳定：给 Java 和 AI 应用工程师的 6 个实战习惯
-date: 2025-08-07
+title: 让提示词更稳定的六个编写习惯
+date: 2026-04-07
+added: 2026-04-07
+written: 2025-08-07
+column: AI 应用
+art: documents
+description: 从任务边界、输入示例和输出格式入手，让结果更容易检查。
 category:
   - 技术教程
 tag:

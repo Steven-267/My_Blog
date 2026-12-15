@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 720 360" width="720" height="360">
+  <defs>
+    <pattern id="dot" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(28)">
+      <circle cx="3" cy="3" r="1.35" fill="#184b43"/>
+    </pattern>
+    <pattern id="line" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(33)">
+      <path d="M1 0v5" stroke="#184b43" stroke-width="1.3"/>
+    </pattern>
+    <filter id="paper" x="0" y="0" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency=".63" numOctaves="3" stitchTiles="stitch" seed="41"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncR type="linear" slope="2.7" intercept="-.85"/>
+        <feFuncG type="linear" slope="2.7" intercept="-.85"/>
+        <feFuncB type="linear" slope="2.7" intercept="-.85"/>
+      </feComponentTransfer>
+    </filter>
+    <path id="glint" d="M0-15C1-4 3-2 13 0 3 1 2 4 0 15-2 4-3 2-13 0-3-2-1-4 0-15Z"/>
+    <g id="cube" stroke="#184b43" stroke-width="3.5" stroke-linejoin="round">
+      <path d="M-48 0 0 24 48 0V47L0 71-48 47Z" fill="#70ae95"/>
+      <path d="M0 24 48 0V47L0 71Z" fill="#326d60"/>
+      <path d="M0 24 48 0V47L0 71Z" fill="url(#dot)" stroke="none"/>
+      <path d="M-48 0 0-24 48 0 0 24Z" fill="#fffae9"/>
+    </g>
+    <g id="cream" stroke="#184b43" stroke-width="3.5" stroke-linejoin="round">
+      <path d="M-48 0 0 24 48 0V47L0 71-48 47Z" fill="#fffae9"/>
+      <path d="M0 24 48 0V47L0 71Z" fill="#e6b87a"/>
+      <path d="M0 24 48 0V47L0 71Z" fill="url(#line)" stroke="none" opacity=".5"/>
+      <path d="M-48 0 0-24 48 0 0 24Z" fill="#fffae9"/>
+    </g>
+    <g id="orange" stroke="#184b43" stroke-width="3.5" stroke-linejoin="round">
+      <path d="M-48 0 0 24 48 0V47L0 71-48 47Z" fill="#e36440"/>
+      <path d="M0 24 48 0V47L0 71Z" fill="#ad492c"/>
+      <path d="M0 24 48 0V47L0 71Z" fill="url(#dot)" stroke="none" opacity=".8"/>
+      <path d="M-48 0 0-24 48 0 0 24Z" fill="#ffad70"/>
+    </g>
+    <g id="node" stroke="#184b43" stroke-width="2.7"><ellipse rx="10" ry="6.7" fill="#e36440"/><ellipse rx="4" ry="2.7" fill="#fffae9" stroke="none"/></g>
+    <pattern id="grid" width="48" height="24" patternUnits="userSpaceOnUse">
+      <path d="M0 0 48 24M0 24 48 0" fill="none" stroke="#4c9f88" stroke-width="1.1"/>
+    </pattern>
+    <path id="track" d="M216 213 264 237 288 225V178L360 142 408 166 432 154V107L456 95"/>
+  </defs>
+  <rect width="720" height="360" fill="#b8dec8"/>
+  <circle cx="360" cy="180" r="138" fill="#d5ead1"/>
+  <ellipse cx="358" cy="232" rx="250" ry="95" fill="url(#grid)" opacity=".46"/>
+  <circle cx="349" cy="129" r="89" fill="url(#dot)" opacity=".22"/>
+  <path d="M168 260 265 307 329 275 408 306 575 222 447 152 297 193Z" fill="#438575"/>
+  <path d="M179 269 277 318 333 287 419 316 585 233 452 162 308 203Z" fill="url(#line)" opacity=".6"/>
+  <path d="M128 201 236 147M274 133 442 49M448 301 576 237M183 284 241 313M522 158 590 192" stroke="#184b43" stroke-width="2" stroke-dasharray="6 7" fill="none"/>
+  <g fill="#184b43">
+    <use xlink:href="#glint" transform="translate(145 156) scale(.85)"/>
+    <use xlink:href="#glint" transform="translate(535 121)"/>
+    <circle cx="205" cy="95" r="3"/><circle cx="596" cy="195" r="3"/>
+    <circle cx="127" cy="202" r="4"/><circle cx="583" cy="234" r="3"/>
+  </g>
+  <g fill="#e36440">
+    <use xlink:href="#glint" transform="translate(306 81)"/>
+    <use xlink:href="#glint" transform="translate(569 166) scale(.65)"/>
+    <circle cx="326" cy="93" r="3.5"/><circle cx="175" cy="182" r="3.5"/>
+  </g>
+  <g fill="#fffae9">
+    <use xlink:href="#glint" transform="translate(379 56) scale(.8)"/>
+    <use xlink:href="#glint" transform="translate(549 283) scale(.66)"/>
+    <use xlink:href="#glint" transform="translate(191 117) scale(.68)"/>
+  </g>
+  <use xlink:href="#orange" transform="translate(239 113) scale(.52)"/>
+  <use xlink:href="#cube" transform="translate(557 203) scale(.43)"/>
+  <use xlink:href="#cream" transform="translate(354 278) scale(.44)"/>
+  <use xlink:href="#cube" x="456" y="189"/>
+  <use xlink:href="#cube" x="456" y="142"/>
+  <use xlink:href="#cream" x="456" y="95"/>
+  <use xlink:href="#cube" x="360" y="189"/>
+  <use xlink:href="#cream" x="360" y="142"/>
+  <use xlink:href="#cube" x="312" y="213"/>
+  <use xlink:href="#cream" x="312" y="166"/>
+  <use xlink:href="#orange" x="408" y="213"/>
+  <use xlink:href="#cube" x="408" y="166"/>
+  <use xlink:href="#cube" x="216" y="213"/>
+  <use xlink:href="#cream" x="264" y="237"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <use xlink:href="#track" stroke="#fffae9" stroke-width="12"/>
+    <use xlink:href="#track" stroke="#e36440" stroke-width="6.5"/>
+  </g>
+  <use xlink:href="#node" x="216" y="213"/>
+  <use xlink:href="#node" x="264" y="237"/>
+  <use xlink:href="#node" x="312" y="166"/>
+  <use xlink:href="#node" x="360" y="142"/>
+  <use xlink:href="#node" x="408" y="166"/>
+  <use xlink:href="#node" x="456" y="95"/>
+  <g fill="none" stroke="#184b43" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M456 93V38"/>
+    <path d="M457 40Q468 30 486 39T518 39L507 54 516 65Q501 72 484 64T457 66Z" fill="#e36440"/>
+    <circle cx="456" cy="34" r="4" fill="#fffae9"/>
+    <path d="M430 57 418 48M425 70 409 68M442 46 438 34"/>
+    <path d="M198 185 188 177M210 178 207 166M220 178 226 170"/>
+  </g>
+  <rect width="720" height="360" filter="url(#paper)" opacity=".18" style="mix-blend-mode:soft-light"/>
+  <rect width="720" height="360" filter="url(#paper)" opacity=".08" style="mix-blend-mode:multiply"/>
+</svg>
