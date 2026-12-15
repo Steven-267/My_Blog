@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="515" viewBox="0 0 760 515" role="img" aria-labelledby="t d" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif"><title id="t">被粗检漏掉的向量，重排也找不回来</title><desc id="d">96 条合成查询 · 三个数字都按命中的查询条数计。128 维时，目标有 29 次没进入前四。用全维向量重排也修复不了。</desc>
+<rect x="0.00" y="0.00" width="760.00" height="515.00" rx="16" fill="#f7f5ec"/>
+<rect x="0.00" y="0.00" width="10.00" height="515.00" rx="4" fill="#14685c"/>
+<text x="35.0" y="49.0" fill="#123a36" font-size="28" font-weight="700" text-anchor="start">被粗检漏掉的向量，重排也找不回来</text>
+<text x="35.0" y="82.0" fill="#526a65" font-size="20" font-weight="520" text-anchor="start">96 条合成查询 · 三个数字都按命中的查询条数计</text>
+<text x="728.0" y="48.0" fill="#d54c25" font-size="16" font-weight="700" text-anchor="end">FIG. 10</text>
+<path d="M35 459L727 459" stroke="#cbd9d1" stroke-width="2"/>
+<text x="35.0" y="494.0" fill="#526a65" font-size="19" font-weight="520" text-anchor="start">128 维时，目标有 29 次没进入前四。用全维向量重排也修复不了。</text>
+<text x="241.0" y="137.0" fill="#526a65" font-size="21" font-weight="610" text-anchor="middle">直接第一</text>
+<text x="434.0" y="137.0" fill="#526a65" font-size="21" font-weight="610" text-anchor="middle">进入前四</text>
+<text x="627.0" y="137.0" fill="#526a65" font-size="21" font-weight="610" text-anchor="middle">重排第一</text>
+<text x="36.0" y="190.0" fill="#123a36" font-size="21" font-weight="620" text-anchor="start">128 维</text>
+<rect x="155.00" y="160.00" width="171.00" height="48.00" rx="5" fill="#e4e9df"/>
+<rect x="155.00" y="160.00" width="44.53" height="48.00" rx="5" fill="#85c9b3"/>
+<text x="241.0" y="192.0" fill="#123a36" font-size="23" font-weight="680" text-anchor="middle">25</text>
+<rect x="348.00" y="160.00" width="171.00" height="48.00" rx="5" fill="#e4e9df"/>
+<rect x="348.00" y="160.00" width="119.34" height="48.00" rx="5" fill="#14685c"/>
+<text x="434.0" y="192.0" fill="#ffffff" font-size="23" font-weight="680" text-anchor="middle">67</text>
+<rect x="541.00" y="160.00" width="171.00" height="48.00" rx="5" fill="#e4e9df"/>
+<rect x="541.00" y="160.00" width="117.56" height="48.00" rx="5" fill="#315c88"/>
+<text x="627.0" y="192.0" fill="#ffffff" font-size="23" font-weight="680" text-anchor="middle">66</text>
+<text x="36.0" y="263.0" fill="#123a36" font-size="21" font-weight="620" text-anchor="start">256 维</text>
+<rect x="155.00" y="233.00" width="171.00" height="48.00" rx="5" fill="#e4e9df"/>
+<rect x="155.00" y="233.00" width="128.25" height="48.00" rx="5" fill="#85c9b3"/>
+<text x="241.0" y="265.0" fill="#123a36" font-size="23" font-weight="680" text-anchor="middle">72</text>
+<rect x="348.00" y="233.00" width="171.00" height="48.00" rx="5" fill="#e4e9df"/>
+<rect x="348.00" y="233.00" width="165.66" height="48.00" rx="5" fill="#14685c"/>
+<text x="434.0" y="265.0" fill="#ffffff" font-size="23" font-weight="680" text-anchor="middle">93</text>
+<rect x="541.00" y="233.00" width="171.00" height="48.00" rx="5" fill="#e4e9df"/>
+<rect x="541.00" y="233.00" width="163.88" height="48.00" rx="5" fill="#315c88"/>
+<text x="627.0" y="265.0" fill="#ffffff" font-size="23" font-weight="680" text-anchor="middle">92</text>
+<text x="36.0" y="336.0" fill="#123a36" font-size="21" font-weight="620" text-anchor="start">512 维</text>
+<rect x="155.00" y="306.00" width="171.00" height="48.00" rx="5" fill="#e4e9df"/>
+<rect x="155.00" y="306.00" width="153.19" height="48.00" rx="5" fill="#85c9b3"/>
+<text x="241.0" y="338.0" fill="#123a36" font-size="23" font-weight="680" text-anchor="middle">86</text>
+<rect x="348.00" y="306.00" width="171.00" height="48.00" rx="5" fill="#e4e9df"/>
+<rect x="348.00" y="306.00" width="171.00" height="48.00" rx="5" fill="#14685c"/>
+<text x="434.0" y="338.0" fill="#ffffff" font-size="23" font-weight="680" text-anchor="middle">96</text>
+<rect x="541.00" y="306.00" width="171.00" height="48.00" rx="5" fill="#e4e9df"/>
+<rect x="541.00" y="306.00" width="169.22" height="48.00" rx="5" fill="#315c88"/>
+<text x="627.0" y="338.0" fill="#ffffff" font-size="23" font-weight="680" text-anchor="middle">95</text>
+<text x="36.0" y="409.0" fill="#123a36" font-size="21" font-weight="620" text-anchor="start">768 维</text>
+<rect x="155.00" y="379.00" width="171.00" height="48.00" rx="5" fill="#e4e9df"/>
+<rect x="155.00" y="379.00" width="169.22" height="48.00" rx="5" fill="#85c9b3"/>
+<text x="241.0" y="411.0" fill="#123a36" font-size="23" font-weight="680" text-anchor="middle">95</text>
+<rect x="348.00" y="379.00" width="171.00" height="48.00" rx="5" fill="#e4e9df"/>
+<rect x="348.00" y="379.00" width="171.00" height="48.00" rx="5" fill="#14685c"/>
+<text x="434.0" y="411.0" fill="#ffffff" font-size="23" font-weight="680" text-anchor="middle">96</text>
+<rect x="541.00" y="379.00" width="171.00" height="48.00" rx="5" fill="#e4e9df"/>
+<rect x="541.00" y="379.00" width="169.22" height="48.00" rx="5" fill="#315c88"/>
+<text x="627.0" y="411.0" fill="#ffffff" font-size="23" font-weight="680" text-anchor="middle">95</text>
+</svg>

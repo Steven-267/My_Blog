@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="531" viewBox="0 0 760 531" role="img" aria-labelledby="t d" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif"><title id="t">多花的钱，换回了多少通过的任务？</title><desc id="d">100 个模拟任务 · 横轴为美元总额，纵轴为通过数。示例按发布日标准单价计算，验收结果为构造数据。左上方更理想。</desc>
+<rect x="0.00" y="0.00" width="760.00" height="531.00" rx="16" fill="#f7f5ec"/>
+<rect x="0.00" y="0.00" width="10.00" height="531.00" rx="4" fill="#14685c"/>
+<text x="35.0" y="49.0" fill="#123a36" font-size="28" font-weight="700" text-anchor="start">多花的钱，换回了多少通过的任务？</text>
+<text x="35.0" y="82.0" fill="#526a65" font-size="20" font-weight="520" text-anchor="start">100 个模拟任务 · 横轴为美元总额，纵轴为通过数</text>
+<text x="728.0" y="48.0" fill="#d54c25" font-size="16" font-weight="700" text-anchor="end">FIG. 11</text>
+<path d="M35 475L727 475" stroke="#cbd9d1" stroke-width="2"/>
+<text x="35.0" y="510.0" fill="#526a65" font-size="19" font-weight="520" text-anchor="start">示例按发布日标准单价计算，验收结果为构造数据。左上方更理想。</text>
+<path d="M95 406L700 406" stroke="#cbd9d1" stroke-width="2"/>
+<text x="81.0" y="412.0" fill="#526a65" font-size="18" font-weight="500" text-anchor="end">80</text>
+<path d="M95 326L700 326" stroke="#cbd9d1" stroke-width="2"/>
+<text x="81.0" y="332.0" fill="#526a65" font-size="18" font-weight="500" text-anchor="end">84</text>
+<path d="M95 246L700 246" stroke="#cbd9d1" stroke-width="2"/>
+<text x="81.0" y="252.0" fill="#526a65" font-size="18" font-weight="500" text-anchor="end">88</text>
+<path d="M95 166L700 166" stroke="#cbd9d1" stroke-width="2"/>
+<text x="81.0" y="172.0" fill="#526a65" font-size="18" font-weight="500" text-anchor="end">92</text>
+<path d="M105 139L105 409" stroke="#cbd9d1" stroke-width="1" stroke-dasharray="3 6"/>
+<text x="105.0" y="447.0" fill="#526a65" font-size="20" font-weight="520" text-anchor="middle">$1</text>
+<path d="M250 139L250 409" stroke="#cbd9d1" stroke-width="1" stroke-dasharray="3 6"/>
+<text x="250.0" y="447.0" fill="#526a65" font-size="20" font-weight="520" text-anchor="middle">$2</text>
+<path d="M395 139L395 409" stroke="#cbd9d1" stroke-width="1" stroke-dasharray="3 6"/>
+<text x="395.0" y="447.0" fill="#526a65" font-size="20" font-weight="520" text-anchor="middle">$3</text>
+<path d="M540 139L540 409" stroke="#cbd9d1" stroke-width="1" stroke-dasharray="3 6"/>
+<text x="540.0" y="447.0" fill="#526a65" font-size="20" font-weight="520" text-anchor="middle">$4</text>
+<path d="M685 139L685 409" stroke="#cbd9d1" stroke-width="1" stroke-dasharray="3 6"/>
+<text x="685.0" y="447.0" fill="#526a65" font-size="20" font-weight="520" text-anchor="middle">$5</text>
+<circle cx="105" cy="406" r="11" fill="#526a65" stroke="#f7f5ec" stroke-width="3"/>
+<text x="124.0" y="396.0" fill="#526a65" font-size="20" font-weight="640" text-anchor="start">仅 Sol</text>
+<circle cx="163.0" cy="246" r="11" fill="#14685c" stroke="#f7f5ec" stroke-width="3"/>
+<text x="157.0" y="218.0" fill="#14685c" font-size="20" font-weight="640" text-anchor="start">重做 10 次</text>
+<circle cx="279.0" cy="186" r="11" fill="#14685c" stroke="#f7f5ec" stroke-width="3"/>
+<text x="279.0" y="157.0" fill="#14685c" font-size="20" font-weight="640" text-anchor="middle">重做 30 次</text>
+<circle cx="453.0" cy="166" r="11" fill="#14685c" stroke="#f7f5ec" stroke-width="3"/>
+<text x="453.0" y="140.0" fill="#14685c" font-size="20" font-weight="640" text-anchor="middle">重做 60 次</text>
+<circle cx="540" cy="206" r="11" fill="#526a65" stroke="#f7f5ec" stroke-width="3"/>
+<text x="540.0" y="246.0" fill="#526a65" font-size="20" font-weight="640" text-anchor="middle">仅 Astra</text>
+<circle cx="685" cy="206" r="11" fill="#d54c25" stroke="#f7f5ec" stroke-width="3"/>
+<text x="713.0" y="179.0" fill="#d54c25" font-size="20" font-weight="640" text-anchor="end">全部双跑</text>
+</svg>

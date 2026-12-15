@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="532" viewBox="0 0 760 532" role="img" aria-labelledby="t d" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif"><title id="t">先排最难的班次，还是给搜索更多步？</title><desc id="d">同一批 1,000 组排班题 · 纵轴为通过独立校验的题数。每次安置一人计一步。这里衡量搜索策略，不代表模型跑分。</desc>
+<rect x="0.00" y="0.00" width="760.00" height="532.00" rx="16" fill="#f7f5ec"/>
+<rect x="0.00" y="0.00" width="10.00" height="532.00" rx="4" fill="#14685c"/>
+<text x="35.0" y="49.0" fill="#123a36" font-size="28" font-weight="700" text-anchor="start">先排最难的班次，还是给搜索更多步？</text>
+<text x="35.0" y="82.0" fill="#526a65" font-size="20" font-weight="520" text-anchor="start">同一批 1,000 组排班题 · 纵轴为通过独立校验的题数</text>
+<text x="728.0" y="48.0" fill="#d54c25" font-size="16" font-weight="700" text-anchor="end">FIG. 08</text>
+<path d="M35 476L727 476" stroke="#cbd9d1" stroke-width="2"/>
+<text x="35.0" y="511.0" fill="#526a65" font-size="19" font-weight="520" text-anchor="start">每次安置一人计一步。这里衡量搜索策略，不代表模型跑分。</text>
+<rect x="150.00" y="107.00" width="15.00" height="15.00" rx="3" fill="#14685c"/>
+<text x="173.0" y="121.0" fill="#526a65" font-size="19" font-weight="520" text-anchor="start">原始班次顺序</text>
+<rect x="389.00" y="107.00" width="15.00" height="15.00" rx="3" fill="#d54c25"/>
+<text x="412.0" y="121.0" fill="#526a65" font-size="19" font-weight="520" text-anchor="start">候选少的优先</text>
+<path d="M106 408.0L720 408.0" stroke="#cbd9d1" stroke-width="2"/>
+<text x="91.0" y="414.0" fill="#526a65" font-size="18" font-weight="500" text-anchor="end">0</text>
+<path d="M106 348.0L720 348.0" stroke="#cbd9d1" stroke-width="2"/>
+<text x="91.0" y="354.0" fill="#526a65" font-size="18" font-weight="500" text-anchor="end">250</text>
+<path d="M106 288.0L720 288.0" stroke="#cbd9d1" stroke-width="2"/>
+<text x="91.0" y="294.0" fill="#526a65" font-size="18" font-weight="500" text-anchor="end">500</text>
+<path d="M106 228.0L720 228.0" stroke="#cbd9d1" stroke-width="2"/>
+<text x="91.0" y="234.0" fill="#526a65" font-size="18" font-weight="500" text-anchor="end">750</text>
+<path d="M106 168.0L720 168.0" stroke="#cbd9d1" stroke-width="2"/>
+<text x="91.0" y="174.0" fill="#526a65" font-size="18" font-weight="500" text-anchor="end">1000</text>
+<rect x="133.00" y="365.52" width="68.00" height="42.48" rx="4" fill="#14685c"/>
+<text x="167.0" y="355.5" fill="#14685c" font-size="21" font-weight="690" text-anchor="middle">177</text>
+<rect x="211.00" y="299.04" width="68.00" height="108.96" rx="4" fill="#d54c25"/>
+<text x="245.0" y="289.0" fill="#d54c25" font-size="21" font-weight="690" text-anchor="middle">454</text>
+<text x="206.0" y="449.0" fill="#123a36" font-size="22" font-weight="640" text-anchor="middle">9 步</text>
+<rect x="336.00" y="220.08" width="68.00" height="187.92" rx="4" fill="#14685c"/>
+<text x="370.0" y="210.1" fill="#14685c" font-size="21" font-weight="690" text-anchor="middle">783</text>
+<rect x="414.00" y="174.24" width="68.00" height="233.76" rx="4" fill="#d54c25"/>
+<text x="448.0" y="164.2" fill="#d54c25" font-size="21" font-weight="690" text-anchor="middle">974</text>
+<text x="409.0" y="449.0" fill="#123a36" font-size="22" font-weight="640" text-anchor="middle">48 步</text>
+<rect x="539.00" y="169.92" width="68.00" height="238.08" rx="4" fill="#14685c"/>
+<text x="573.0" y="159.9" fill="#14685c" font-size="21" font-weight="690" text-anchor="middle">992</text>
+<rect x="617.00" y="168.00" width="68.00" height="240.00" rx="4" fill="#d54c25"/>
+<text x="651.0" y="158.0" fill="#d54c25" font-size="21" font-weight="690" text-anchor="middle">1000</text>
+<text x="612.0" y="449.0" fill="#123a36" font-size="22" font-weight="640" text-anchor="middle">512 步</text>
+</svg>
