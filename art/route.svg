@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img" aria-label="浏览器中的文件夹和指引资源地址的路标">
+  <defs>
+    <pattern id="grain" patternUnits="userSpaceOnUse" width="81" height="73">
+      <path stroke="#184b43" opacity=".16" stroke-width="1.2" d="M11 14h1m13-7h1M1 60h2m63 7h1M56 33h1M23 56h1m24 4h1M72 15h2M32 36h1M7 30h1"/>
+      <path stroke="#fffae9" opacity=".58" stroke-width="1.4" d="M14 67h2M22 22h2m30-13h1M67 29h2M74 54h1m-27-7h2M37 11h1m-27 31h1m15 6h1"/>
+    </pattern>
+    <pattern id="dots" patternUnits="userSpaceOnUse" width="7" height="7" patternTransform="rotate(28)">
+      <circle cx="2" cy="2" r="1.1" fill="#184b43"/>
+    </pattern>
+    <pattern id="cross" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(38)">
+      <path stroke="#184b43" stroke-width="1.4" d="M1 0v7"/>
+    </pattern>
+    <path id="spark" d="M0-16C2-5 4-2 13 0 4 2 2 5 0 16-2 5-4 2-13 0-4-2-2-5 0-16Z"/>
+  </defs>
+  <rect width="720" height="360" fill="#eddcb6"/>
+  <ellipse cx="360" cy="194" rx="189" ry="110" fill="url(#dots)" opacity=".32"/>
+  <circle cx="360" cy="177" r="137" fill="#fffae9" opacity=".52"/>
+  <ellipse cx="368" cy="302" rx="157" ry="11" fill="#184b43" opacity=".22"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke="#184b43" stroke-width="4.5">
+    <path d="M171 214c-130-91 346-196 396-65S163 304 154 238" stroke-width="2.5" stroke-dasharray="2 10" opacity=".68"/>
+    <path d="M189 93v15m-8-7h16m352 130v15m-8-7h16" stroke="#e36440"/>
+
+    <rect x="214" y="74" width="285" height="201" rx="17" fill="#184b43"/>
+    <rect x="205" y="64" width="285" height="201" rx="17" fill="#fffae9"/>
+    <path d="M205 105V81q0-17 17-17h251q17 0 17 17v24Z" fill="#81b5a0"/>
+    <circle cx="226" cy="85" r="5" fill="#e36440"/><circle cx="244" cy="85" r="5" fill="#f4c14f"/>
+    <circle cx="262" cy="85" r="5" fill="#f8edcd"/>
+    <rect x="286" y="78" width="180" height="14" rx="7" fill="#fffae9" stroke-width="3"/>
+    <path d="M316 85h71" stroke-width="3"/>
+    <path d="M237 137h92M237 152h47M237 166h65" stroke-width="6" stroke="#699b86"/>
+    <path d="M338 140h69v55h-69Z" fill="#b5d8c4"/><path d="M340 194l23-31 15 21 10-14 17 24" fill="#184b43"/>
+    <g transform="translate(189 193) rotate(-6)">
+      <path d="M0 96V12Q0 0 12 0H60l18 20h60q14 0 14 15v62Z" fill="#e36440"/>
+      <path d="M8 90V38h127v52Z" fill="#fffae9"/>
+      <path d="M0 96l22-43q3-7 12-7h129q8 0 4 9l-20 41Z" fill="#f4b947"/>
+      <path d="M4 92l20-37h49L57 92Z" stroke="none" fill="url(#dots)"/>
+    </g>
+    <g transform="translate(449 119) rotate(5)">
+      <rect x="-9" y="-7" width="20" height="184" rx="8" fill="#ffda83"/>
+      <path d="M-54 6H58l25 25-25 25H-54Z" fill="#e36440"/>
+      <path d="M-20 31h67M33 17l14 14-14 14" stroke="#fffae9" stroke-width="6"/>
+      <path d="M53 71H-60l-25 25 25 25H53Z" fill="#276453"/>
+      <path d="M20 96h-67m14-14-14 14 14 14" stroke="#fffae9" stroke-width="6"/>
+    </g>
+  </g>
+  <g fill="#fffae9"><use href="#spark" x="237" y="58"/><use href="#spark" x="565" y="155"/><use href="#spark" x="185" y="275"/></g>
+  <g fill="#184b43"><use href="#spark" x="140" y="185"/><use href="#spark" transform="translate(517 53) scale(.8)"/><circle cx="555" cy="121" r="3"/><circle cx="226" cy="245" r="4"/></g>
+  <g fill="#e36440"><circle cx="153" cy="119" r="5"/><circle cx="584" cy="201" r="4"/><circle cx="498" cy="281" r="4"/></g>
+  <rect width="720" height="360" fill="url(#grain)"/>
+</svg>
