@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="360" viewBox="0 0 720 360" role="img" aria-label="命令行、流转路径和三层红色 Redis 数据块">
+  <defs>
+    <pattern id="grain" patternUnits="userSpaceOnUse" width="81" height="73">
+      <path stroke="#8e482d" opacity=".17" stroke-width="1.2" d="M11 14h1m13-7h1M1 60h2m63 7h1M56 33h1M23 56h1m24 4h1M72 15h2M32 36h1M7 30h1"/>
+      <path stroke="#fffae9" opacity=".69" stroke-width="1.4" d="M14 67h2M22 22h2m30-13h1M67 29h2M74 54h1m-27-7h2M37 11h1m-27 31h1m15 6h1"/>
+    </pattern>
+    <pattern id="dots" patternUnits="userSpaceOnUse" width="7" height="7" patternTransform="rotate(28)">
+      <circle cx="2" cy="2" r="1.1" fill="#184b43"/>
+    </pattern>
+    <pattern id="cross" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(37)">
+      <path stroke="#184b43" stroke-width="1.25" d="M1 0v6"/>
+    </pattern>
+    <path id="spark" d="M0-16C2-5 4-2 13 0 4 2 2 5 0 16-2 5-4 2-13 0-4-2-2-5 0-16Z"/>
+    <path id="wall" d="M231 112H489V138Q489 145 478 150L375 196Q361 202 346 196L241 150Q231 146 231 138Z"/>
+    <path id="tile" d="M241 102 345 58Q357 53 371 58L479 102Q499 111 480 120L373 167Q360 173 346 167L241 120Q221 111 241 102Z"/>
+    <g id="layer" stroke="#184b43" stroke-width="4.4" stroke-linejoin="round" stroke-linecap="round">
+      <use href="#wall" x="7" y="6" fill="#184b43"/>
+      <use href="#tile" x="7" y="6" fill="#184b43"/>
+      <use href="#wall" fill="#c44c36"/>
+      <path d="M233 117 360 167V197Q354 197 347 194L242 148Q233 144 233 138Z" fill="#ea724c" stroke="none"/>
+      <path d="M361 166 487 112V139Q487 144 479 148L374 194Q367 197 361 197Z" fill="url(#cross)" stroke="none" opacity=".84"/>
+      <path d="M239 131 354 180V196L243 148Q235 144 239 131Z" fill="url(#dots)" opacity=".51" stroke="none"/>
+      <use href="#tile" fill="#e36440"/>
+      <path d="M245 113 345 158Q354 162 361 161" fill="none" stroke="#ffac72" stroke-width="4"/>
+    </g>
+    <rect id="terminal" width="96" height="76" rx="10"/>
+  </defs>
+  <rect width="720" height="360" fill="#f5d1b8"/>
+  <ellipse cx="366" cy="301" rx="165" ry="12" fill="#e4ac90"/>
+  <ellipse cx="368" cy="300" rx="149" ry="11" opacity=".51" fill="url(#dots)"/>
+  <path d="M231 239C117 221 111 150 204 116 300 81 442 77 531 121 623 166 580 245 486 247" fill="none" stroke="#935846" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="3 9"/>
+  <g fill="#fffae9">
+    <use href="#spark" transform="translate(469 70) scale(.9)"/>
+    <use href="#spark" transform="translate(194 266) scale(.8)"/>
+    <use href="#spark" transform="translate(610 145) scale(.66)"/>
+    <circle cx="108" cy="200" r="4"/><circle cx="536" cy="268" r="4.8"/>
+  </g>
+  <g fill="#184b43">
+    <use href="#spark" transform="translate(174 84)"/>
+    <use href="#spark" transform="translate(596 241) scale(.94)"/>
+    <circle cx="504" cy="86" r="3"/><circle cx="209" cy="213" r="3.8"/>
+  </g>
+  <g stroke="#e36440" fill="none" stroke-width="4.3" stroke-linecap="round">
+    <path d="M135 236h14m-7-7v14M560 83h15m-7.5-7.5v15"/>
+    <circle cx="121" cy="105" r="6"/>
+  </g>
+  <g fill="none" stroke="#184b43" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M243 70l-13-15M261 63l-5-16M230 83l-14-5"/>
+    <path d="m211 231 8 11-13 7m304 6-8-10 11-8"/>
+    <g transform="translate(110 133) rotate(-9)">
+      <use href="#terminal" x="6" y="6" fill="#184b43"/>
+      <use href="#terminal" fill="#fffae9"/>
+      <path fill="#71a393" d="M0 20V10Q0 0 10 0H86Q96 0 96 10V20Z"/>
+      <path d="M12 10h.5m10 0h.5m10 0h.5" stroke-width="5"/>
+      <path d="M22 35l13 12-13 12m22 0h25" stroke-width="6.5"/>
+      <path stroke="none" d="M0 55Q2 68 23 68H78Q92 68 95 55V68Q94 76 82 76H13Q1 76 0 64Z" fill="url(#dots)"/>
+    </g>
+    <g transform="translate(521 129) rotate(10)">
+      <path d="M25 5H6V65H25M62 5H81V65H62" stroke-width="16"/>
+      <path d="M21 1H2V61H21M58 1H77V61H58" stroke-width="15"/>
+      <path d="M21 1H2V61H21M58 1H77V61H58" stroke="#fffae9" stroke-width="7.3"/>
+      <path d="M25 32h.3m14 0h.3m14 0h.3" stroke-width="8" stroke="#e36440"/>
+    </g>
+  </g>
+  <use href="#layer" y="98"/>
+  <use href="#layer" y="49"/>
+  <use href="#layer"/>
+  <g fill="#fffae9">
+    <path d="m346 68 11 9 24-2-13 8 12 9-25-3-14 9 1-11-23-4 23-4Z"/>
+    <ellipse cx="304" cy="111" rx="22" ry="11"/>
+    <path d="m319 131 61-7-17 27Z"/>
+  </g>
+  <path fill="#184b43" d="m376 111 31-13 36 13-31 14Z"/>
+  <path fill="#a44333" d="m376 111 31-13 5 27Z"/>
+  <rect width="720" height="360" fill="url(#grain)"/>
+</svg>
