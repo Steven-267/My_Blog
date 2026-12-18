@@ -11,6 +11,8 @@ article: false
 
 最近我给 Redis 的 Node.js 客户端 [ioredis](https://github.com/redis/ioredis/pull/2354) 修了一个小问题。一个 GET 请求在自动管线里丢了命令名。修复只有一行，解释清楚这一行却值得写一整篇[调试记录](./tech/实践/ioredis-callbuffer.md)。
 
+另外三次修复都和时机有关。切换窗口时，[Radix UI](https://github.com/radix-ui/primitives/pull/4364) 的提示框应该关闭。用方向键移动后，[TDesign](https://github.com/Tencent/tdesign-vue-next/pull/7168) 要能用回车选中选项。[Cherry Markdown](https://github.com/Tencent/cherry-markdown/pull/2028) 则要在渲染首个公式前加载 MathJax 扩展。这三项改动都已合并。
+
 ## 关于这些手记
 
 最早收进这个仓库的是 2024 年的算法笔记。后来我开始写消息队列、分布式锁和 AI 应用。现在我更喜欢从一个可以复现的现象写起，留下最小的例子和验证方法。

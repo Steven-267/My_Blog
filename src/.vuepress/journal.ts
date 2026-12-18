@@ -47,9 +47,9 @@ export const journal: Plugin = {
           : "";
         return {
           path: page.path, title: page.title, description: String(fm.description),
-          column: fm.column, art: fm.art, series: fm.series, cover: fm.cover, highlight: fm.highlight,
+          column: fm.column, art: fm.art, series: fm.series, cover: fm.cover, coverAlt: fm.coverAlt, highlight: fm.highlight,
           experiment: fm.experiment, tags: fm.tag || [], categories: fm.category || [],
-          date, published, written: day(fm.written ?? fm.date), archiveKey, reviewMonth, monthLabel,
+          date, published, releaseTime: fm.releaseTime ?? "09:00", written: day(fm.written ?? fm.date), archiveKey, reviewMonth, monthLabel,
           revised: day(fm.revised), revisionNote: fm.revisionNote,
           minutes: Math.max(1, Math.ceil(chars / 420)),
         };
@@ -59,7 +59,7 @@ export const journal: Plugin = {
     if (app.env.isBuild) {
       const items = [...posts].sort((a, b) => b.published.localeCompare(a.published)).map(post => {
         const link = new URL(app.options.base + post.path.slice(1), origin).href;
-        const date = new Date(post.published + "T09:00:00+08:00").toUTCString();
+        const date = new Date(post.published + "T" + post.releaseTime + ":00+08:00").toUTCString();
         const label = post.reviewMonth ? post.reviewMonth.slice(0, 4) + " 年 " + post.monthLabel + " · " : "";
         return "<item><title>" + escapeXml(label + post.title) + "</title><link>" + link +
           "</link><guid>" + link + "</guid><pubDate>" + date + "</pubDate><description>" +

@@ -36,7 +36,7 @@ watch(current, () => { limit.value = 10 })
     </div>
     <div class="cards">
       <a class="post-card" v-for="post in filtered.slice(0, 3)" :key="post.path" :href="withBase(post.path)">
-        <div class="cover"><img :src="withBase(post.cover || '/art/' + post.art + '.svg')" alt="" width="720" height="360"/></div>
+        <div class="cover"><img :src="withBase(post.cover || '/art/' + post.art + '.svg')" :alt="post.coverAlt || ''" width="720" height="360"/></div>
         <div class="meta"><strong>{{ post.column }}</strong><i></i><span v-if="post.reviewMonth" class="month-label">{{ post.monthLabel }}</span><time v-else>{{ post.published }}</time><i></i>{{ post.minutes }} 分钟</div>
         <h3>{{ post.title }}</h3>
         <p>{{ post.description }}</p>

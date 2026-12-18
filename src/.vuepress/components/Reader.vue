@@ -30,7 +30,7 @@ const headers = computed(() => page.value.headers.filter(h => !h.title.startsWit
         <span><Icon name="clock" :size="15"/> {{ post.minutes }} 分钟</span>
         <a v-if="post.experiment" class="lab-source" :href="withBase('/experiments/' + post.experiment)" :download="post.experiment">下载实验代码 (.py)</a>
       </div>
-      <img v-if="post.cover" class="column-cover" :src="withBase(post.cover)" width="1164" height="776" fetchpriority="high" alt=""/>
+      <img v-if="post.cover" class="column-cover" :src="withBase(post.cover)" width="1164" height="776" fetchpriority="high" :alt="post.coverAlt || ''"/>
       <p class="revision" v-if="post.revisionNote"><strong>修订说明</strong>　{{ post.revisionNote }}</p>
       <Content class="prose theme-hope-content" :key="post.path"/>
       <p class="post-info" v-if="post.date !== post.published || post.written !== post.published">原稿日期 {{ post.written }} · 仓库收录 {{ post.date }} · 本站发布 {{ post.published }}</p>
