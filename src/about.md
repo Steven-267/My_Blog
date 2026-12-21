@@ -13,6 +13,8 @@ article: false
 
 另外三次修复都和时机有关。切换窗口时，[Radix UI](https://github.com/radix-ui/primitives/pull/4364) 的提示框应该关闭。用方向键移动后，[TDesign](https://github.com/Tencent/tdesign-vue-next/pull/7168) 要能用回车选中选项。[Cherry Markdown](https://github.com/Tencent/cherry-markdown/pull/2028) 则要在渲染首个公式前加载 MathJax 扩展。这三项改动都已合并。
 
+在 AntV，我给 [L7](https://github.com/antvis/L7/pull/3016) 补上了图层不兼容时的提示，也修复了 [G6](https://github.com/antvis/G6/pull/7722) 中松开 Shift 后快捷键状态残留的问题。两项修复都已合并。最近还遇到一个几何问题，两个图形的边界明明交了四次，程序却说没有相交。我把坐标、图解和能跑的例子写进了[这篇手记](./tech/实践/shallow-crossings.md)。
+
 ## 关于这些手记
 
 最早收进这个仓库的是 2024 年的算法笔记。后来我开始写消息队列、分布式锁和 AI 应用。现在我更喜欢从一个可以复现的现象写起，留下最小的例子和验证方法。
