@@ -1,5 +1,7 @@
 ---
 date: 2026-12-19
+revised: 2026-12-21
+revisionNote: Netflix 已将修复和回归测试合入主分支，文末补充了合并记录。
 releaseTime: "01:11"
 column: 开源实践
 art: java
@@ -87,4 +89,4 @@ for (long upper : PercentileBuckets
 
 新测试在原实现上于 16 这个桶边界失败，`bucket(15)` 得到 21，预期是 16。修复后，`PercentileBucketsTest` 的 12 项用例全部通过；API 模块的 JUnit 扫描有 1,717 项通过、14 项中止和 1 项跳过，没有失败。完整 Gradle 任务要求 JDK 25，本机未安装该版本，所以没有完成全仓 Gradle 构建。
 
-修复目前在 [Netflix Spectator #1363](https://github.com/Netflix/spectator/pull/1363) 等待维护者审核。代码改动和边界测试都可以在 [PR 差异](https://github.com/Netflix/spectator/pull/1363/files)中查看。
+2026 年 12 月 21 日，Netflix 将 [Spectator #1363](https://github.com/Netflix/spectator/pull/1363) 合入了 `main`。在[合并提交](https://github.com/Netflix/spectator/commit/f34bfdcf02b3f98543805bd3a1718b17b8be9523)里可以看到这次改动的两部分。生产代码限制候选下标，测试则逐个检查桶的两端，让输入 15 这样的边界值也有机会暴露错误。
