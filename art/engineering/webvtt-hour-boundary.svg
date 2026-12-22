@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">一小时整的半秒字幕</title>
+  <desc id="desc">电影胶片中的夕阳落在山湖之间。橙色的字幕区间从 59:59.750 延续到 01:00:00.250，中间的播放指针正对一小时。</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#102e38"/><stop offset=".36" stop-color="#275762"/>
+      <stop offset=".68" stop-color="#8da799"/><stop offset=".94" stop-color="#f0af79"/>
+    </linearGradient>
+    <linearGradient id="lake" x2="0" y2="1">
+      <stop stop-color="#e49b61"/><stop offset=".14" stop-color="#69948c"/><stop offset="1" stop-color="#13474a"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ffb35f" stop-opacity=".95"/><stop offset="1" stop-color="#ffac59" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="film" width="60" height="38" patternUnits="userSpaceOnUse">
+      <rect x="14" y="5" width="32" height="26" rx="6" fill="#eddfbf"/>
+    </pattern>
+    <pattern id="ticks" width="40" height="22" patternUnits="userSpaceOnUse">
+      <path d="M0 0v22m20-12v12" stroke="#e9e3c8" stroke-width="3" opacity=".52"/>
+    </pattern>
+    <path id="pine" d="M0 0l-10 34 5-2-13 27 9-4-16 31 19-5v19H6V81l19 5L9 55l9 4L5 32l5 2Z"/>
+    <path id="star" d="M0-11Q1-1 10 0 1 1 0 11-1 1-10 0-1-1 0-11" fill="#fff1bf"/>
+  </defs>
+  <rect width="1200" height="800" fill="#102f34"/>
+  <path d="M0 72H1200V452H0Z" fill="url(#sky)"/>
+  <ellipse cx="890" cy="339" rx="328" ry="245" fill="url(#glow)"/>
+  <circle cx="890" cy="339" r="116" fill="#ffe4a6"/>
+  <g fill="#ffebbd" opacity=".68">
+    <path d="M968 276l134-8 47 8h51v9H927zM658 334l54-6 81 11H633z"/>
+    <path d="M1032 189l60-9 80 11h-167z"/>
+    <circle cx="83" cy="135" r="3"/><circle cx="511" cy="131" r="3"/><circle cx="656" cy="244" r="3"/>
+    <circle cx="1018" cy="134" r="3"/><circle cx="774" cy="211" r="2"/>
+  </g>
+  <use href="#star" x="703" y="156"/><use href="#star" x="1139" y="230"/>
+  <g font-family="Menlo, Consolas, monospace" fill="#fff3d4">
+    <text x="91" y="191" font-size="30" letter-spacing="6" font-weight="600">WEBVTT</text>
+    <text x="80" y="320" font-size="123" letter-spacing="-5" font-weight="700">01:00:00</text>
+  </g>
+  <path fill="#678680" d="M0 372l139-45 150 61 85-21 32 8 82-40 47 14 32-9 143 69 42-17 29 14 68-20 46 16 165-78 58 11 82-26v143H0Z"/>
+  <path fill="#356563" d="M0 353l152 27 47-14 121 47 63-33 76 23 98-34 180 73 180-25 137-59 41 14 105-44v124H0Z"/>
+  <path fill="#1d4c50" d="M0 368l182 30 53 24 64-5 103 23 41-10 104 19h287l94-16 62-19 55 4 155-50v85H0Z"/>
+  <path d="M0 452H1200V561H0Z" fill="url(#lake)"/>
+  <path fill="#ffe4a6" d="M711 457h310l-93 6H784zM832 470h142l-31 5H799zM748 483h162l-96 5zM850 494h96l-112 6zM775 506h81l-29 4zM837 519h73l-61 4z"/>
+  <path fill="#97b5a2" d="M378 470h208l-69 5zM571 491h181l-93 4zM460 511h167l-103 5zM964 485h137l-77 5z"/>
+  <g fill="#102f34">
+    <path d="M0 395l94 12 128 67 211 19 46 18 251 19 124 22 145-42 71-6 130-76v142H0Z"/>
+    <use href="#pine" transform="translate(58 282) scale(1.6)"/><use href="#pine" transform="translate(118 359) scale(.89)"/>
+    <use href="#pine" transform="translate(173 381) scale(1.05)"/><use href="#pine" transform="translate(221 427) scale(.59)"/>
+    <use href="#pine" transform="translate(1157 340) scale(1.4)"/><use href="#pine" transform="translate(1106 402) scale(.9)"/>
+    <use href="#pine" transform="translate(1072 446) scale(.64)"/>
+    <path d="M728 263q14-12 28 0 9-19 31-15-20 3-29 24-15-14-30-9M682 278q11-8 20 1 5-12 22-10-14 2-21 16-12-9-21-7"/>
+  </g>
+  <path d="M80 550H1120V572H80Z" fill="url(#ticks)"/>
+  <rect x="80" y="580" width="1040" height="29" rx="8" fill="#527773"/>
+  <rect x="340" y="580" width="520" height="29" rx="6" fill="#f27d47" stroke="#102f34" stroke-width="6"/>
+  <path fill="#fff1cd" d="M582 535h36v15l-15 13v60h-6v-60l-15-13z"/>
+  <g font-size="33" fill="#fff1cd" font-family="Menlo, Consolas, monospace" text-anchor="middle">
+    <text x="340" y="662">59:59.750</text>
+    <text x="860" y="662">01:00:00.250</text>
+  </g>
+  <rect width="1200" height="38" transform="translate(0 18)" fill="url(#film)"/>
+  <rect width="1200" height="38" transform="translate(0 744)" fill="url(#film)"/>
+</svg>
