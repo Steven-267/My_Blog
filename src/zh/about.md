@@ -28,6 +28,8 @@ article: false
 
 在[阿里 ahooks](https://github.com/alibaba/hooks/pull/3059) 里，组件重渲染后，拖拽预览终于能用上新的图片和光标偏移量。在 [AntV G2](https://github.com/antvis/G2/pull/8614) 里，仪表盘可以直接显示 `Ready` 这样的字符串。这两项修复都已合并。
 
+在 Semi Design 里，我修了两个容易被忽略的数据问题。[数字输入框](https://github.com/DouyinFE/semi-design/pull/4130)能保留 `12,34 €` 里的小数部分，[数组过滤函数](https://github.com/DouyinFE/semi-design/pull/4135)也会保留未被指定删除的重复值。
+
 在 AntV，我给 [L7](https://github.com/antvis/L7/pull/3016) 补上了图层不兼容时的提示，也修复了 [G6](https://github.com/antvis/G6/pull/7722) 中松开 Shift 后快捷键状态残留的问题。两项修复都已合并。最近还遇到一个几何问题，两个图形的边界明明交了四次，程序却说没有相交。我把坐标、图解和能跑的例子写进了[这篇手记](../tech/实践/shallow-crossings.md)。
 
 ## 关于这些手记

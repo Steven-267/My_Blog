@@ -4,6 +4,7 @@ import { Content, withBase } from 'vuepress/client'
 import { slug } from '../languages'
 import { useJournal } from './useJournal'
 import Icon from './Icon.vue'
+import Selected from './Selected.vue'
 import Feed from './Feed.vue'
 import Search from './Search.vue'
 import Reader from './Reader.vue'
@@ -26,7 +27,6 @@ const tags = computed(() => [...new Map(posts.value.flatMap(p => p.tags).map(tag
 const listing = computed(() => {
   switch (meta.value.section) {
     case 'articles': return posts.value
-    case 'featured': return posts.value.filter(p => ['essay', 'redis', 'stream'].includes(p.art))
     case 'tag': return posts.value.filter(p => p.tags.some(tag => slug(tag) === slug(page.value.title)))
     case 'category': return posts.value.filter(p => p.categories.includes(page.value.title))
     case 'folder': return posts.value.filter(p => decodeURIComponent(en.value ? p.otherPath : p.path).startsWith(meta.value.prefix))
@@ -68,15 +68,16 @@ function toggle() {
           <div class="welcome">
             <div class="eyebrow">THINK DIFFERENT. CODE BETTER.</div>
             <h1>{{ t('你好，我是 ', 'Hi, I’m ') }}<em>Steven</em><span>.</span></h1>
-            <p>{{ t('写后端，做开源，动手验证 AI 工程里的问题。', 'I build backend services, fix open source bugs and run small experiments with AI.') }}</p>
+            <p>{{ t('写后端，参与开源，记录能亲手复现的调试过程和 AI 实验。', 'I write about backend systems, open source fixes and AI experiments you can run.') }}</p>
             <div class="actions">
-              <a class="primary" href="#articles">{{ t('浏览文章', 'Browse articles') }} <Icon name="down" :size="17" /></a>
-              <a :href="withBase(paths.feed)"><Icon name="rss" :size="17"/> {{ t('订阅 RSS', 'RSS feed') }}</a>
+              <a class="primary" :href="withBase(paths.featured)">{{ t('精选阅读', 'Start here') }} <Icon name="arrow" :size="17" /></a>
+              <a href="#articles">{{ t('最新文章', 'Latest articles') }} <Icon name="down" :size="17"/></a>
             </div>
           </div>
         </section>
         <Feed :key="page.lang"/>
       </main>
+      <Selected v-else-if="meta.section === 'featured'" />
       <Reader v-else-if="post" :post="post" />
       <main v-else-if="path === paths.about" class="page about">
         <div class="eyebrow">{{ t('ABOUT', 'STEVEN’S NOTES') }}</div><h1>{{ page.title }}</h1>
@@ -140,6 +141,6 @@ function toggle() {
         <a v-for="p in listing" :key="p.path" :href="withBase(p.path)" class="row-link"><span v-if="p.reviewMonth" class="month-label">{{ p.monthLabel }}</span><time v-else>{{ p.date }}</time><b>{{ p.title }}</b></a>
       </main>
     </div>
-    <footer class="wrap foot"><span>© Steven · Think Different. Code Better.</span><a :href="withBase(paths.topics)">{{ t('标签', 'Topics') }}</a><a href="https://github.com/Steven-267/My_Blog">GitHub</a><a :href="withBase(paths.feed)">RSS</a></footer>
+    <footer class="wrap foot"><span>© Steven · Think Different. Code Better.</span><a :href="withBase(paths.featured)">{{ t('精选阅读', 'Start here') }}</a><a :href="withBase(paths.articles)">{{ t('全部文章', 'All articles') }}</a><a :href="withBase(paths.topics)">{{ t('标签', 'Topics') }}</a><a href="https://github.com/Steven-267/My_Blog">GitHub</a><a :href="withBase(paths.feed)"><Icon name="rss" :size="14"/> RSS</a></footer>
   </div>
 </template>

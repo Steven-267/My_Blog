@@ -28,6 +28,8 @@ Several bugs came down to timing. [Radix UI](https://github.com/radix-ui/primiti
 
 In [Alibaba ahooks](https://github.com/alibaba/hooks/pull/3059), a drag preview now picks up the new image and cursor offset after a render. In [AntV G2](https://github.com/antvis/G2/pull/8614), a gauge can display a literal label such as `Ready`. Both fixes have been merged.
 
+Two fixes in Semi Design cover small details that matter when editing data. [InputNumber](https://github.com/DouyinFE/semi-design/pull/4130) keeps the cents in a value like `12,34 €`. [The array filter](https://github.com/DouyinFE/semi-design/pull/4135) preserves repeated values that should stay in the list.
+
 I also contributed a warning for incompatible map layers in [AntV L7](https://github.com/antvis/L7/pull/3016) and fixed a lingering shortcut after releasing Shift in [G6](https://github.com/antvis/G6/pull/7722). A geometry bug in the same ecosystem sent me looking for [four missing intersections](./posts/shallow-crossings.html). The article includes the coordinates, a diagram and a runnable example.
 
 ## About these notes

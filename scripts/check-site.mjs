@@ -3,6 +3,7 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 import { load } from 'cheerio'
 import { editions } from './editions.mjs'
+import { buildIndex, search } from '../src/.vuepress/components/search.mjs'
 import posts from '../src/.vuepress/.temp/journal.js'
 
 const dir = 'src/.vuepress/dist'
@@ -50,6 +51,9 @@ for (const path of sitemap) {
   assert.equal(relative($('link[type="application/rss+xml"]').attr('href')), lang === 'zh-CN' ? '/rss.xml' : '/feed.xml', path)
   const post = byPath.get(path)
   if (!post) continue
+  assert.deepEqual($('.chapters a').map((_, el) => el.attribs.href).get(), $('.outline a').map((_, el) => el.attribs.href).get(), path)
+  const patch = $('.byline .patch').attr('href')
+  if (patch) assert($('.prose a').toArray().some(el => el.attribs.href === patch || el.attribs.href === patch + '/files'), path)
   assert.equal(post.otherPath, other, path)
   assert.equal($('.copy > h1').text(), post.title, path)
   assert($('.reader .prose').text().trim().length > 50, path)
@@ -81,6 +85,22 @@ for (const [path, target, anchor] of anchors) {
 for (const locale of ['zh', 'en']) {
   const zh = locale === 'zh'
   const localized = posts.filter(p => p.locale === locale)
+  const home = load(read(zh ? '/zh/' : '/'))
+  const selected = relative(home('.actions .primary').attr('href'))
+  assert.equal(selected, zh ? '/star/' : '/featured/')
+  const picks = load(read(selected))
+  const articles = picks('.picks .post-card, .picks .row-link').map((_, el) => relative(el.attribs.href)).get()
+  assert.equal(new Set(articles).size, 9)
+  assert(articles.every(path => byPath.get(path)?.locale === locale))
+  assert.equal(picks('.picks .patch').length, 3)
+  const index = buildIndex(localized, posts)
+  for (const query of ['股票代码', 'Qlib 股票代码', 'ＱＬＩＢ', 'How Qlib lost']) {
+    const matches = search(index, query)
+    assert.equal(matches[0].post.locale, locale)
+    assert(matches[0].post.path.endsWith('/qlib-leading-zeros.html'), query)
+    assert.equal(new Set(matches.map(m => m.post.path)).size, matches.length)
+  }
+  assert.equal(search(index, 'qlib nonexistentkeyword').length, 0)
   const feed = xml(zh ? '/rss.xml' : '/feed.xml')
   const archive = read(zh ? '/timeline/' : '/archive/')
   const monthly = read(zh ? '/tag/月度手记/' : '/topics/ai-monthly/')

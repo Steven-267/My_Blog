@@ -35,8 +35,8 @@ watch(current, () => { limit.value = 10 })
         </button>
       </div>
     </div>
-    <div class="cards">
-      <a class="post-card" v-for="post in filtered.slice(0, 3)" :key="post.path" :href="withBase(post.path)">
+    <div class="cards" :class="{ headlines: filtered.length >= 4 }">
+      <a class="post-card" v-for="post in filtered.slice(0, 4)" :key="post.path" :href="withBase(post.path)">
         <div class="cover"><img :src="withBase(post.cover || '/art/' + post.art + '.svg')" :alt="post.coverAlt || ''" width="720" height="360"/></div>
         <div class="meta"><strong>{{ post.column }}</strong><i></i><span v-if="post.reviewMonth" class="month-label">{{ post.monthLabel }}</span><time v-else>{{ post.published }}</time><i></i>{{ minutes(post.minutes) }}</div>
         <h3>{{ post.title }}</h3>
@@ -44,7 +44,7 @@ watch(current, () => { limit.value = 10 })
       </a>
     </div>
     <div class="briefs">
-      <a class="row-link" v-for="p in filtered.slice(3,limit)" :href="withBase(p.path)" :key="p.path">
+      <a class="row-link" v-for="p in filtered.slice(4,limit)" :href="withBase(p.path)" :key="p.path">
         <span v-if="p.reviewMonth" class="month-label">{{ p.monthLabel }}</span><time v-else>{{ p.published }}</time><b>{{ p.title }}</b><small>{{ p.column }}</small><Icon name="arrow" :size="17"/>
       </a>
     </div>
