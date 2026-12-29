@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="en" width="1680" height="903" viewBox="0 0 1680 903" role="img" aria-labelledby="title desc" font-family="Inter, Helvetica, Arial, sans-serif">
+  <title id="title">Four boundary crossings at an angle of just 1.15°</title>
+  <desc id="desc">Rectangle A and parallelogram B intersect at (−100, −1), (0, −1), (0, 1) and (100, 1). The vertical scale is enlarged about eightfold. For the same inputs in either order, antvis/util returned false before the fix and true after it. Both versions return false for parallel segments with overlapping bounding boxes.</desc>
+  <rect width="1680" height="903" fill="#fff"/>
+  <g fill="#183430">
+    <text x="66" y="84" font-size="46" font-weight="700">Four crossings at an angle of just 1.15°</text>
+    <text x="1614" y="77" font-size="26" font-weight="700" text-anchor="end" font-family="Menlo, Consolas, monospace">antvis/util · #141</text>
+    <text x="66" y="158" font-size="24" fill="#526e69">All vertices lie outside the other polygon. Vertical scale enlarged by about 8×.</text>
+    <circle cx="973.5" cy="148.5" r="9" fill="#126f64"/>
+    <text x="996" y="157" font-size="23">Rectangle A</text>
+    <circle cx="1186.5" cy="148.5" r="9" fill="#c4631a"/>
+    <text x="1209" y="157" font-size="23">Parallelogram B</text>
+    <circle cx="1399.5" cy="148.5" r="9" fill="#153931"/>
+    <text x="1422" y="157" font-size="23">Intersection</text>
+  </g>
+  <rect x="66" y="199.5" width="1548" height="393" rx="21" fill="#f3f7f6"/>
+  <path d="M138 221V565M372 221V565M606 221V565M840 221V565M1074 221V565M1308 221V565M1542 221V565" fill="none" stroke="#dbe8e5" stroke-width="1.8" stroke-dasharray="6 7.5"/>
+  <polygon id="rectangle-a" points="138,432 1542,432 1542,357 138,357" fill="#138675" fill-opacity=".16" stroke="#126f64" stroke-width="4.5"/>
+  <polygon id="parallelogram-b" points="138,544.5 1542,319.5 1542,244.5 138,469.5" fill="#ee8b30" fill-opacity=".21" stroke="#c4631a" stroke-width="4.5"/>
+  <g id="intersections" fill="#153931" stroke="#fff" stroke-width="3.9">
+    <circle cx="372" cy="432" r="9"><title>(-100, -1)</title></circle>
+    <circle cx="840" cy="432" r="9"><title>(0, -1)</title></circle>
+    <circle cx="840" cy="357" r="9"><title>(0, 1)</title></circle>
+    <circle cx="1308" cy="357" r="9"><title>(100, 1)</title></circle>
+  </g>
+  <rect x="66" y="621" width="760.5" height="159" rx="18" fill="#fff1e9"/>
+  <rect x="853.5" y="621" width="760.5" height="159" rx="18" fill="#e7f5ef"/>
+  <g fill="#183430">
+    <text x="99" y="673" font-size="24" font-weight="700">Before · 12b7cc6</text>
+    <text x="793.5" y="675" font-family="Menlo, Consolas, monospace" font-size="34" font-weight="700" text-anchor="end" fill="#b44220">false</text>
+    <text x="99" y="735" font-size="26">Treating the edges as parallel misses all four crossings.</text>
+    <text x="886.5" y="673" font-size="24" font-weight="700">After · d0fafe4</text>
+    <text x="1581" y="675" font-family="Menlo, Consolas, monospace" font-size="34" font-weight="700" text-anchor="end" fill="#0d6c4d">true</text>
+    <text x="886.5" y="735" font-size="26">A nonzero cross product lets us test both segments.</text>
+  </g>
+  <text x="66" y="848" font-size="24" fill="#526e69">Swapping A and B gives the same results. Both versions return false for parallel segments with overlapping bounding boxes.</text>
+</svg>

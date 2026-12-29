@@ -1,0 +1,18 @@
+
+.symbol-demo[data-v-de8cccd8] { margin: 1.5em 0; padding: clamp(12px, 3vw, 24px); border: 1px solid var(--rule); border-radius: 15px; background: var(--panel);
+}
+.methods[data-v-de8cccd8] { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; margin-bottom: 18px;
+}
+#notes .methods button[data-v-de8cccd8] { font-size: clamp(12px, 2.5vw, 15px); line-height: 1.4; padding: 9px 4px; border-radius: 8px;
+}
+#notes .methods button[aria-pressed=true][data-v-de8cccd8] { background: var(--soft); color: var(--accent); font-weight: 680;
+}
+.ticker[data-v-de8cccd8] { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; text-align: center; font: 600 17px/2.2 ui-monospace, monospace;
+}
+.ticker span[data-v-de8cccd8]:nth-child(2) { color: var(--muted);
+}
+strong[data-v-de8cccd8] { display: block; text-align: center; color: var(--ember); border-top: 1px solid var(--rule); margin-top: 15px; padding-top: 15px; font-size: 15px;
+}
+.distinct[data-v-de8cccd8] { color: var(--accent);
+}
+

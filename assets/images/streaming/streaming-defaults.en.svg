@@ -1,0 +1,36 @@
+<svg lang="en" role="img" aria-labelledby="t d" width="1200" height="760" viewBox="0 0 1200 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <title id="t">Streaming choices for common use cases</title>
+  <desc id="d">Use server-sent events to display model output, WebSocket for interactive sessions, and gRPC streaming between services. For delayed logs or terminal output, check buffering and flushing.</desc>
+  <rect width="1200" height="760" fill="#F6F8FC"/>
+  <rect x="40" y="32" width="1120" height="696" rx="28" fill="white" stroke="#D9E2F2" stroke-width="2"/>
+  <text x="80" y="92" fill="#122033" font-size="34" font-family="Arial, sans-serif" font-weight="700">Streaming choices for common use cases</text>
+  <text x="80" y="128" fill="#5A6B85" font-size="18" font-family="Arial, sans-serif">Start with a default, then adjust it to the constraints of your application.</text>
+
+  <rect x="80" y="180" width="490" height="220" rx="26" fill="#EEF4FF" stroke="#BCD0F8" stroke-width="2"/>
+  <circle cx="130" cy="235" r="22" fill="#2458E6"/>
+  <text x="130" text-anchor="middle" y="243" fill="white" font-size="22" font-family="Arial, sans-serif" font-weight="700">1</text>
+  <text x="170" y="235" fill="#183153" font-size="28" font-family="Arial, sans-serif" font-weight="700">LLM output in a browser</text>
+  <text x="170" y="276" fill="#4E607A" font-size="20" font-family="Arial, sans-serif">Use SSE with tokens or chunks</text>
+  <text x="170" y="318" fill="#4E607A" font-size="18" font-family="Arial, sans-serif"><tspan x="170" dy="0">Simple browser integration makes it easy</tspan><tspan x="170" dy="24">to display text as if someone were typing.</tspan></text>
+
+  <rect x="630" y="180" width="490" height="220" rx="26" fill="#F3FBF6" stroke="#BDE3C5" stroke-width="2"/>
+  <circle cx="680" cy="235" r="22" fill="#1F8F58"/>
+  <text x="680" text-anchor="middle" y="243" fill="white" font-size="22" font-family="Arial, sans-serif" font-weight="700">2</text>
+  <text x="720" y="235" fill="#143B28" font-size="28" font-family="Arial, sans-serif" font-weight="700">Real-time interaction</text>
+  <text x="720" y="276" fill="#4F6C5D" font-size="20" font-family="Arial, sans-serif">Use WebSocket</text>
+  <text x="720" y="318" fill="#4F6C5D" font-size="18" font-family="Arial, sans-serif"><tspan x="720" dy="0">Send chat messages, edits, voice streams</tspan><tspan x="720" dy="24">and control signals in both directions.</tspan></text>
+
+  <rect x="80" y="440" width="490" height="220" rx="26" fill="#FFF8EE" stroke="#F3D4A3" stroke-width="2"/>
+  <circle cx="130" cy="495" r="22" fill="#D9822B"/>
+  <text x="130" text-anchor="middle" y="503" fill="white" font-size="22" font-family="Arial, sans-serif" font-weight="700">3</text>
+  <text x="170" y="495" fill="#5A3717" font-size="28" font-family="Arial, sans-serif" font-weight="700">Streams between services</text>
+  <text x="170" y="536" fill="#7A5A38" font-size="20" font-family="Arial, sans-serif">Use gRPC streaming</text>
+  <text x="170" y="578" fill="#7A5A38" font-size="18" font-family="Arial, sans-serif"><tspan x="170" dy="0">Send frequent updates with low latency</tspan><tspan x="170" dy="24">and stream data in both directions.</tspan></text>
+
+  <rect x="630" y="440" width="490" height="220" rx="26" fill="#FBF5FF" stroke="#D8C2F1" stroke-width="2"/>
+  <circle cx="680" cy="495" r="22" fill="#7C41D9"/>
+  <text x="680" text-anchor="middle" y="503" fill="white" font-size="22" font-family="Arial, sans-serif" font-weight="700">4</text>
+  <text x="720" y="495" fill="#3A2259" font-size="28" font-family="Arial, sans-serif" font-weight="700">Logs and terminal output</text>
+  <text x="720" y="536" fill="#5E4A7B" font-size="20" font-family="Arial, sans-serif">Check buffering and flush behavior</text>
+  <text x="720" y="578" fill="#5E4A7B" font-size="18" font-family="Arial, sans-serif"><tspan x="720" dy="0">A buffer can delay output even when</tspan><tspan x="720" dy="24">the protocol supports streaming.</tspan></text>
+</svg>

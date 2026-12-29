@@ -1,0 +1,47 @@
+<svg lang="en" xmlns="http://www.w3.org/2000/svg" width="760" height="521" viewBox="0 0 760 521" role="img" aria-labelledby="t d" font-family="system-ui, PingFang SC, Microsoft YaHei, sans-serif"><title id="t">When do four agents slow things down?</title><desc id="d">Each row simulates 32 units of work, including coordination costs in the elapsed time. Darker cells indicate slower runs. Balanced independent tasks see the largest gains. Serial dependencies make extra agents slower.</desc>
+<rect x="0.00" y="0.00" width="760.00" height="521.00" rx="16" fill="#f7f5ec"/>
+<rect x="0.00" y="0.00" width="10.00" height="521.00" rx="4" fill="#14685c"/>
+<text x="35.0" y="49.0" fill="#123a36" font-size="28" font-weight="700" text-anchor="start">When do four agents slow things down?</text>
+<text x="35.0" y="82.0" fill="#526a65" font-size="20" font-weight="520" text-anchor="start">32 units of work per row · Darker cells mean longer runtimes</text>
+<text x="728.0" y="48.0" fill="#d54c25" font-size="16" font-weight="700" text-anchor="end">FIG. 07</text>
+<path d="M35 465L727 465" stroke="#cbd9d1" stroke-width="2"/>
+<text x="35.0" y="500.0" fill="#526a65" font-size="19" font-weight="520" text-anchor="start">Parallel tasks benefit most. Coordination slows down serial work.</text>
+<text x="270.0" y="129.0" fill="#526a65" font-size="21" font-weight="610" text-anchor="middle">1 agent</text>
+<text x="446.0" y="129.0" fill="#526a65" font-size="21" font-weight="610" text-anchor="middle">2 agents</text>
+<text x="622.0" y="129.0" fill="#526a65" font-size="21" font-weight="610" text-anchor="middle">4 agents</text>
+<text x="34.0" y="179.0" fill="#123a36" font-size="21" font-weight="620" text-anchor="start">Balanced</text>
+<rect x="187.00" y="144.00" width="166.00" height="52.00" rx="6" fill="#3d6f67"/>
+<text x="270.0" y="179.0" fill="#ffffff" font-size="25" font-weight="700" text-anchor="middle">32</text>
+<rect x="363.00" y="144.00" width="166.00" height="52.00" rx="6" fill="#a6c6b8"/>
+<text x="446.0" y="179.0" fill="#123a36" font-size="25" font-weight="700" text-anchor="middle">19</text>
+<rect x="539.00" y="144.00" width="166.00" height="52.00" rx="6" fill="#d7efdd"/>
+<text x="622.0" y="179.0" fill="#123a36" font-size="25" font-weight="700" text-anchor="middle">13</text>
+<text x="34.0" y="240.0" fill="#123a36" font-size="21" font-weight="620" text-anchor="start">One slow task</text>
+<rect x="187.00" y="205.00" width="166.00" height="52.00" rx="6" fill="#3d6f67"/>
+<text x="270.0" y="240.0" fill="#ffffff" font-size="25" font-weight="700" text-anchor="middle">32</text>
+<rect x="363.00" y="205.00" width="166.00" height="52.00" rx="6" fill="#56837a"/>
+<text x="446.0" y="240.0" fill="#ffffff" font-size="25" font-weight="700" text-anchor="middle">29</text>
+<rect x="539.00" y="205.00" width="166.00" height="52.00" rx="6" fill="#46766d"/>
+<text x="622.0" y="240.0" fill="#ffffff" font-size="25" font-weight="700" text-anchor="middle">31</text>
+<text x="34.0" y="301.0" fill="#123a36" font-size="21" font-weight="620" text-anchor="start">2 tool slots</text>
+<rect x="187.00" y="266.00" width="166.00" height="52.00" rx="6" fill="#3d6f67"/>
+<text x="270.0" y="301.0" fill="#ffffff" font-size="25" font-weight="700" text-anchor="middle">32</text>
+<rect x="363.00" y="266.00" width="166.00" height="52.00" rx="6" fill="#a6c6b8"/>
+<text x="446.0" y="301.0" fill="#123a36" font-size="25" font-weight="700" text-anchor="middle">19</text>
+<rect x="539.00" y="266.00" width="166.00" height="52.00" rx="6" fill="#96b9ab"/>
+<text x="622.0" y="301.0" fill="#123a36" font-size="25" font-weight="700" text-anchor="middle">21</text>
+<text x="34.0" y="362.0" fill="#123a36" font-size="21" font-weight="620" text-anchor="start">Fork and join</text>
+<rect x="187.00" y="327.00" width="166.00" height="52.00" rx="6" fill="#3d6f67"/>
+<text x="270.0" y="362.0" fill="#ffffff" font-size="25" font-weight="700" text-anchor="middle">32</text>
+<rect x="363.00" y="327.00" width="166.00" height="52.00" rx="6" fill="#669086"/>
+<text x="446.0" y="362.0" fill="#ffffff" font-size="25" font-weight="700" text-anchor="middle">27</text>
+<rect x="539.00" y="327.00" width="166.00" height="52.00" rx="6" fill="#56837a"/>
+<text x="622.0" y="362.0" fill="#ffffff" font-size="25" font-weight="700" text-anchor="middle">29</text>
+<text x="34.0" y="423.0" fill="#123a36" font-size="21" font-weight="620" text-anchor="start">Serial tasks</text>
+<rect x="187.00" y="388.00" width="166.00" height="52.00" rx="6" fill="#3d6f67"/>
+<text x="270.0" y="423.0" fill="#ffffff" font-size="25" font-weight="700" text-anchor="middle">32</text>
+<rect x="363.00" y="388.00" width="166.00" height="52.00" rx="6" fill="#255a54"/>
+<text x="446.0" y="423.0" fill="#ffffff" font-size="25" font-weight="700" text-anchor="middle">35</text>
+<rect x="539.00" y="388.00" width="166.00" height="52.00" rx="6" fill="#154d48"/>
+<text x="622.0" y="423.0" fill="#ffffff" font-size="25" font-weight="700" text-anchor="middle">37</text>
+</svg>
