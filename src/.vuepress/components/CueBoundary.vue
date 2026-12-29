@@ -1,5 +1,7 @@
 <script setup>
 import { computed, ref } from 'vue'
+import { useJournal } from './useJournal'
+const { t } = useJournal()
 
 // 时间轴以整点为零，单位为毫秒。只演示文中三条字幕的匹配与命中。
 const offset = ref(0)
@@ -12,20 +14,20 @@ const long = /\d{1,3}:\d{2}:\d{2}\.\d{1,3}/.source
 const either = /\d{1,3}:(?:\d{2}:)?\d{2}\.\d{1,3}/.source
 const pair = stamp => new RegExp(stamp + '-->' + stamp)
 const versions = [
-  { name: '修复前', rules: [pair(long), pair(short)] },
-  { name: '修复后', rules: [pair(either)] },
+  { name: t('修复前', 'Before'), rules: [pair(long), pair(short)] },
+  { name: t('修复后', 'After'), rules: [pair(either)] },
 ]
 const results = computed(() => versions.map(({ name, rules }) => {
   const found = rules.some(rule => rule.test(line.value.replace(/\s+/g, '')))
-  const text = offset.value < -250 ? (found ? 'A' : 'A · 时间行 · B')
-    : offset.value < 250 ? (found ? 'B' : '无字幕') : 'C'
+  const text = offset.value < -250 ? (found ? 'A' : t('A · 时间行 · B', 'A · timing · B'))
+    : offset.value < 250 ? (found ? 'B' : t('无字幕', 'No cue')) : 'C'
   return { name, found, text }
 }))
 </script>
 
 <template>
-  <section class="cue-demo" aria-label="WebVTT 时间行识别实验">
-    <label class="format"><input v-model="padded" type="checkbox">给起点补上零小时</label>
+  <section class="cue-demo" :aria-label="t('WebVTT 时间行识别实验', 'WebVTT timestamp demo')">
+    <label class="format"><input v-model="padded" type="checkbox">{{ t('给起点补上零小时', 'Add zero hours to the start time') }}</label>
     <div class="timing">{{ line }}</div>
     <div class="window" aria-hidden="true">
       <span>A</span><span>B</span><span>C</span>
@@ -33,13 +35,13 @@ const results = computed(() => versions.map(({ name, rules }) => {
     </div>
     <label class="playhead">
       <input v-model.number="offset" type="range" min="-500" max="500" step="1"
-        aria-label="播放位置" :aria-valuetext="clock">
-      <span>播放位置 <b>{{ clock }}</b></span>
+        :aria-label="t('播放位置', 'Playhead')" :aria-valuetext="clock">
+      <span>{{ t('播放位置', 'Playhead') }} <b>{{ clock }}</b></span>
     </label>
     <div class="results-row" aria-live="polite" aria-atomic="true">
       <div v-for="result in results" :key="result.name">
-        <span>{{ result.name }} · {{ result.found ? 3 : 2 }} 条</span>
-        <strong :class="{ empty: result.text === '无字幕' }">{{ result.text }}</strong>
+        <span>{{ result.name }} · {{ result.found ? 3 : 2 }} {{ t('条', 'cues') }}</span>
+        <strong :class="{ empty: result.text === t('无字幕', 'No cue') }">{{ result.text }}</strong>
       </div>
     </div>
   </section>

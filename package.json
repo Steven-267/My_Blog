@@ -12,6 +12,8 @@
   },
   "devDependencies": {
     "@vuepress/bundler-webpack": "2.0.0-rc.14",
+    "cheerio": "1.0.0-rc.12",
+    "gray-matter": "^4.0.3",
     "vue": "^3.4.37",
     "vuepress": "2.0.0-rc.14",
     "vuepress-theme-hope": "2.0.0-rc.52",

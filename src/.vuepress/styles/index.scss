@@ -314,3 +314,98 @@ html body { background: var(--sheet); }
     .lab-plot figcaption { font-size: 13px; }
   }
 }
+
+#notes {
+  .language {
+    display: inline-flex;
+    align-items: center;
+    padding: 3px;
+    gap: 2px;
+    font-size: 13px;
+    font-weight: 600;
+    background: var(--panel);
+    border: 1px solid var(--rule);
+    border-radius: 10px;
+    white-space: nowrap;
+    a, span { text-align: center; min-width: 35px; line-height: 28px; padding: 0 6px; border-radius: 7px; }
+    span { color: var(--accent); background: var(--soft); }
+    a:hover { background: var(--sheet); text-decoration: underline; text-underline-offset: 3px; }
+  }
+  .tools { gap: clamp(13px, 1.5vw, 20px); }
+  nav { gap: clamp(18px, 2.4vw, 36px); white-space: nowrap; }
+  .mast-inner { gap: 14px; }
+  &:lang(en) {
+    .welcome p { max-width: min(44%, 410px); letter-spacing: 0; line-height: 1.5; text-wrap: pretty; }
+    .intro h1 { margin-block: 13px 9px; }
+    .meta { flex-wrap: wrap; gap: 4px 8px; }
+    .post-card h3 { line-height: 1.28; letter-spacing: -.025em; }
+    .post-card p { line-height: 1.58; -webkit-line-clamp: 3; }
+    .prose { line-height: 1.75; }
+    .prose h2, .reader h1 { line-height: 1.21; letter-spacing: -.025em; }
+    .shelf small { display: block; padding: 0; }
+    .post-card h3, .page h1, .reader h1 { text-wrap: pretty; }
+    .row-link .month-label { width: 124px; }
+    .filters button { padding-inline: 12px; }
+  }
+}
+@media (max-width: 1160px) {
+  #notes {
+    .find span, kbd { display: none; }
+    .find { padding: 0; border: 0; background: none; color: inherit; }
+    .find svg { width: 20px; height: 20px; }
+    nav { gap: 20px; }
+  }
+}
+@media (min-width: 751px) and (max-width: 960px) {
+  #notes {
+    .mast-inner { flex-wrap: wrap; padding-top: 15px; gap: 8px; }
+    nav { width: 100%; order: 3; justify-content: center; gap: 7vw; }
+    nav a { padding: 6px 0 10px; }
+    .post-card .meta { font-size: 12px; }
+  }
+}
+@media (max-width: 750px) {
+  #notes {
+    nav { gap: 6px; padding-inline: 1%; font-size: clamp(12px, 3.55vw, 15px); }
+    .mast-inner { gap: 9px 4px; }
+    .language { font-size: 12px; padding: 2px; }
+    .language a, .language span { min-width: 30px; line-height: 27px; padding-inline: 5px; }
+    .tools { gap: 12px; }
+    .tools .profile-link { display: none; }
+    &:lang(en) {
+      .welcome p { max-width: 100%; }
+      .filters { flex-wrap: wrap; justify-content: flex-start; gap: 3px; }
+      .filters button { white-space: nowrap; padding-inline: clamp(5px, 1.5vw, 10px); }
+      .row-link .month-label { width: 97px; white-space: normal; }
+      .byline .lab-source { margin-left: 0; }
+    }
+  }
+}
+@media (max-width: 398px) {
+  #notes {
+    .wrap { width: calc(100% - 28px); }
+    .brand { font-size: 20px; gap: 5px; }
+    .brand img { width: 28px; height: 28px; }
+    .tools { gap: 9px; }
+    .actions { gap: 14px; }
+    .actions .primary { padding-inline: 12px; }
+  }
+}
+@media (max-width: 545px) {
+  #notes:lang(en) .filters {
+    justify-content: space-between;
+    gap: 1px;
+    button { font-size: clamp(12px, 3.3vw, 13px); }
+  }
+}
+@media (max-width: 365px) {
+  #notes:lang(en) .filters { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px; }
+  #notes:lang(en) .filters button { padding-inline: 4px; }
+}
+@media (max-width: 349px) {
+  #notes {
+    .brand { font-size: 18px; gap: 4px; }
+    .brand img { width: 25px; height: 25px; }
+    .tools { gap: 7px; }
+  }
+}

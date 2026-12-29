@@ -1,6 +1,6 @@
 ---
 home: true
-title: 首页
-description: Steven 的技术手记，记录后端开发、开源贡献、AI 应用和算法实验。
+title: Home
+description: Steven’s notes on backend development, open source, AI engineering and algorithms, with small examples you can run.
 article: false
 ---
