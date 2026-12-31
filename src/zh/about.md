@@ -18,6 +18,10 @@ article: false
 - **输入 15**。Netflix Spectator 的直方图把 15 放进上界为 21 的桶，跳过了 16。我把[怎么算出这个错误下标](../tech/实践/percentile-bucket-boundary.md)写成了笔记，[修复和测试](https://github.com/Netflix/spectator/pull/1363)都已合并。
 - **半秒字幕**。在 [xgplayer](https://github.com/bytedance/xgplayer/pull/1990) 里，起点省略零小时、终点写出一小时，整句字幕就会被拼进上一句。可以在[这篇手记](../tech/实践/webvtt-hour-boundary.md)里拖动时间轴，对比修复前后的结果。
 
+## 2026 年的四个测试
+
+只看数组长度，或者只看轮播图最后停在哪一页，会漏掉什么？在[这篇年度开源复盘](../tech/实践/open-source-2026.md)里，可以动手试试 Jolt Physics 的空区间，追踪 Taro 漏掉的回调，检查 Kettu 移动失败后多出的文件，再离线跑一遍 RAGFlow 的 SDK 示例。
+
 ## 其他开源实践
 
 我给 Redis 的 Node.js 客户端 [ioredis](https://github.com/redis/ioredis/pull/2354) 修过一个小问题。一个 GET 请求在自动管线里丢了命令名。修复只有一行，解释清楚这一行却值得写一整篇[调试记录](../tech/实践/ioredis-callbuffer.md)。

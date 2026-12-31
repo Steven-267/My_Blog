@@ -8,6 +8,7 @@ export default defineClientConfig({
     app.component("Tradeoff", Tradeoff);
     app.component("CueBoundary", defineAsyncComponent(() => import("./components/CueBoundary.vue")));
     app.component("SymbolDemo", defineAsyncComponent(() => import("./components/SymbolDemo.vue")));
+    app.component("EraseRange", defineAsyncComponent(() => import("./components/EraseRange.vue")));
   },
   layouts: { Layout: Journal, BlogHome: Journal, BlogType: Journal, BlogCategory: Journal, Timeline: Journal, NotFound: Journal },
 });

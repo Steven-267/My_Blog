@@ -18,6 +18,10 @@ Three inputs stand out from my open source work.
 - **A sample of 15.** Netflix Spectator put it in a histogram bucket ending at 21, skipping 16. I wrote up [the index calculation](./posts/percentile-bucket-boundary.html) and the team merged [the fix and tests](https://github.com/Netflix/spectator/pull/1363).
 - **Half a second of subtitles.** A cue starting just before the one-hour mark could become part of the preceding cue in [xgplayer](https://github.com/bytedance/xgplayer/pull/1990). [Move the playhead](./posts/webvtt-hour-boundary.html) to compare the two parsers.
 
+## Four tests from 2026
+
+What would a test miss if it checked only the final array size or the last slide on screen? In [my 2026 open source review](./posts/open-source-2026.html), you can move an empty range through a Jolt Physics array, follow a missing Taro callback, inspect a failed move in Kettu and try a RAGFlow SDK example offline.
+
 ## Other fixes
 
 In [ioredis](https://github.com/redis/ioredis/pull/2354), a GET request lost its command name in an automatic pipeline. The fix took one line. [Explaining it](./posts/ioredis-callbuffer.html) took a little longer.
